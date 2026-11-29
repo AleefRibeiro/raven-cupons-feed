@@ -3,9 +3,9 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-11-29",
-  "checkedAt": "2026-11-29T13:58:28.000Z",
-  "generatedAt": "2026-11-29T13:58:34.378Z",
-  "freshUntil": "2026-11-29T19:58:28.000Z",
+  "checkedAt": "2026-11-29T16:56:23.000Z",
+  "generatedAt": "2026-11-29T16:56:25.912Z",
+  "freshUntil": "2026-11-29T22:56:23.000Z",
   "status": "fresh",
   "coupons": [
     {
@@ -22,6 +22,38 @@
       "expiresAt": null,
       "observedAt": "2026-11-29T13:58:28.000Z",
       "freshUntil": "2026-11-29T19:58:28.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "PROMONOML30",
+      "terms": "30% OFF em compras de R$1+, limitado a R$500.\n\nCondições da publicação (código 1 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-11-29T16:56:23.000Z",
+      "freshUntil": "2026-11-29T22:56:23.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "SUPERPROMO15",
+      "terms": "15% OFF em compras de R$1+, limitado a R$500.\n\nCondições da publicação (código 2 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-11-29T16:56:23.000Z",
+      "freshUntil": "2026-11-29T22:56:23.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "PROMOFLASH15",
+      "terms": "15% OFF em compras de R$1+, limitado a R$500.\n\nCondições da publicação (código 3 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-11-29T16:56:23.000Z",
+      "freshUntil": "2026-11-29T22:56:23.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "VALEAPENANOMELI25",
+      "terms": "25% OFF em compras de R$1+, limitado a R$500.\n\nCondições da publicação (código 4 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-11-29T16:56:23.000Z",
+      "freshUntil": "2026-11-29T22:56:23.000Z",
       "testedInCart": false
     }
   ]
