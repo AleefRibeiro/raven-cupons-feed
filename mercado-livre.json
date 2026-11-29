@@ -3,9 +3,9 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-11-29",
-  "checkedAt": "2026-11-29T19:56:39.000Z",
-  "generatedAt": "2026-11-29T19:56:52.798Z",
-  "freshUntil": "2026-11-30T01:56:39.000Z",
+  "checkedAt": "2026-11-29T23:05:06.000Z",
+  "generatedAt": "2026-11-29T23:05:11.459Z",
+  "freshUntil": "2026-11-30T02:59:59.999Z",
   "status": "fresh",
   "coupons": [
     {
@@ -166,6 +166,30 @@
       "expiresAt": null,
       "observedAt": "2026-11-29T19:56:39.000Z",
       "freshUntil": "2026-11-30T01:56:39.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "6F9MELI",
+      "terms": "R$150 OFF em compras de R$999+.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-11-29T23:05:06.000Z",
+      "freshUntil": "2026-11-30T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIS9D",
+      "terms": "R$60 OFF em compras de R$399+.\n\nCondições da publicação (código 2 de 3): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-11-29T23:05:06.000Z",
+      "freshUntil": "2026-11-30T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELI33M",
+      "terms": "R$30 OFF em compras de R$199+.\n\nCondições da publicação (código 3 de 3): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-11-29T23:05:06.000Z",
+      "freshUntil": "2026-11-30T02:59:59.999Z",
       "testedInCart": false
     }
   ]
