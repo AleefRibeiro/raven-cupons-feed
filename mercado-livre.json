@@ -3,35 +3,33 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-11-30",
-  "checkedAt": "2026-11-30T19:20:03.000Z",
-  "generatedAt": "2026-11-30T19:20:34.691Z",
-  "freshUntil": "2026-12-01T01:20:03.000Z",
+  "checkedAt": "2026-11-30T20:00:25.000Z",
+  "generatedAt": "2026-11-30T20:00:29.064Z",
+  "freshUntil": "2026-12-01T02:00:25.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "CYBERCONSTRUCAO",
-      "terms": "10% OFF; compra mínima de R$ 99. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em compras de R$99+; teto R$50.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Demais categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-11-30T19:20:03.000Z",
-      "freshUntil": "2026-12-01T01:20:03.000Z",
-      "testedInCart": false,
-      "minTotalCents": 9900
+      "observedAt": "2026-11-30T20:00:25.000Z",
+      "freshUntil": "2026-12-01T02:00:25.000Z",
+      "testedInCart": false
     },
     {
       "code": "KEKMELI",
-      "terms": "R$ 150 OFF; compra mínima de R$ 1.099. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$150 OFF em TVs e Celulares de R$1.099+.\n\nCondições da publicação (código 2 de 3): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Demais categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-11-30T18:06:54.000Z",
-      "freshUntil": "2026-12-01T00:06:54.000Z",
-      "testedInCart": false,
-      "minTotalCents": 109900
+      "observedAt": "2026-11-30T20:00:25.000Z",
+      "freshUntil": "2026-12-01T02:00:25.000Z",
+      "testedInCart": false
     },
     {
       "code": "7HCMELI",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em Lojas Oficiais; teto R$50. Mínimo não informado.\n\nCondições da publicação (código 3 de 3): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Demais categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-11-30T18:06:54.000Z",
-      "freshUntil": "2026-12-01T00:06:54.000Z",
+      "observedAt": "2026-11-30T20:00:25.000Z",
+      "freshUntil": "2026-12-01T02:00:25.000Z",
       "testedInCart": false
     },
     {
