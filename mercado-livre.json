@@ -3,9 +3,46 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-11-30",
-  "checkedAt": null,
-  "generatedAt": "2026-11-30T03:00:49.281Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-11-30T13:36:09.595Z",
+  "generatedAt": "2026-11-30T13:36:20.633Z",
+  "freshUntil": "2026-11-30T19:36:09.595Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "MELIQDA",
+      "terms": "R$ 150 OFF em compras a partir de R$ 1.199.\n\nCondições da publicação (código 1 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis. Sujeitos à disponibilidade; confirme no carrinho. Vigência e demais restrições não informadas.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T13:36:09.595Z",
+      "freshUntil": "2026-11-30T19:36:09.595Z",
+      "testedInCart": false,
+      "minTotalCents": 119900
+    },
+    {
+      "code": "MELIY02",
+      "terms": "R$ 50 OFF em compras a partir de R$ 399.\n\nCondições da publicação (código 2 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis. Sujeitos à disponibilidade; confirme no carrinho. Vigência e demais restrições não informadas.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T13:36:09.595Z",
+      "freshUntil": "2026-11-30T19:36:09.595Z",
+      "testedInCart": false,
+      "minTotalCents": 39900
+    },
+    {
+      "code": "MELI464",
+      "terms": "R$ 40 OFF em compras a partir de R$ 299.\n\nCondições da publicação (código 3 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis. Sujeitos à disponibilidade; confirme no carrinho. Vigência e demais restrições não informadas.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T13:36:09.595Z",
+      "freshUntil": "2026-11-30T19:36:09.595Z",
+      "testedInCart": false,
+      "minTotalCents": 29900
+    },
+    {
+      "code": "MELI5GN",
+      "terms": "R$ 15 OFF em compras a partir de R$ 159.\n\nCondições da publicação (código 4 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis. Sujeitos à disponibilidade; confirme no carrinho. Vigência e demais restrições não informadas.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T13:36:09.595Z",
+      "freshUntil": "2026-11-30T19:36:09.595Z",
+      "testedInCart": false,
+      "minTotalCents": 15900
+    }
+  ]
 }
