@@ -3,18 +3,28 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-11-30",
-  "checkedAt": "2026-11-30T20:00:25.000Z",
-  "generatedAt": "2026-11-30T20:00:29.064Z",
-  "freshUntil": "2026-12-01T02:00:25.000Z",
+  "checkedAt": "2026-11-30T20:47:30.000Z",
+  "generatedAt": "2026-11-30T20:47:35.668Z",
+  "freshUntil": "2026-12-01T02:47:30.000Z",
   "status": "fresh",
   "coupons": [
     {
-      "code": "CYBERCONSTRUCAO",
-      "terms": "10% OFF em compras de R$99+; teto R$50.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Demais categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "code": "CYBERMODA",
+      "terms": "15% OFF; compra mínima de R$ 59. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
       "expiresAt": null,
-      "observedAt": "2026-11-30T20:00:25.000Z",
-      "freshUntil": "2026-12-01T02:00:25.000Z",
-      "testedInCart": false
+      "observedAt": "2026-11-30T20:47:30.000Z",
+      "freshUntil": "2026-12-01T02:47:30.000Z",
+      "testedInCart": false,
+      "minTotalCents": 5900
+    },
+    {
+      "code": "CYBERCONSTRUCAO",
+      "terms": "10% OFF; compra mínima de R$ 99. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T20:47:30.000Z",
+      "freshUntil": "2026-12-01T02:47:30.000Z",
+      "testedInCart": false,
+      "minTotalCents": 9900
     },
     {
       "code": "KEKMELI",
