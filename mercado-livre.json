@@ -4,7 +4,7 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-11-30",
   "checkedAt": "2026-11-30T13:36:09.595Z",
-  "generatedAt": "2026-11-30T13:36:20.633Z",
+  "generatedAt": "2026-11-30T13:37:28.837Z",
   "freshUntil": "2026-11-30T19:36:09.595Z",
   "status": "fresh",
   "coupons": [
@@ -43,6 +43,69 @@
       "freshUntil": "2026-11-30T19:36:09.595Z",
       "testedInCart": false,
       "minTotalCents": 15900
+    },
+    {
+      "code": "PROMOFASHION",
+      "terms": "15% OFF; compra mínima de R$ 79; desconto máximo de R$ 20. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T13:05:56.000Z",
+      "freshUntil": "2026-11-30T19:05:56.000Z",
+      "testedInCart": false,
+      "minTotalCents": 7900
+    },
+    {
+      "code": "PROMOFLASH15",
+      "terms": "15% OFF; compra mínima de R$ 1; desconto máximo de R$ 500; itens selecionados. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T13:05:56.000Z",
+      "freshUntil": "2026-11-30T19:05:56.000Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "QUEROPROMO22",
+      "terms": "22% OFF; compra mínima de R$ 1; desconto máximo de R$ 500; itens selecionados. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T13:05:56.000Z",
+      "freshUntil": "2026-11-30T19:05:56.000Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "VEMPROMELI25",
+      "terms": "25% OFF; compra mínima de R$ 1; desconto máximo de R$ 500; itens selecionados. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T13:05:56.000Z",
+      "freshUntil": "2026-11-30T19:05:56.000Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "CHEGUEIML30",
+      "terms": "30% OFF; compra mínima de R$ 1; desconto máximo de R$ 500; itens selecionados. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T13:05:56.000Z",
+      "freshUntil": "2026-11-30T19:05:56.000Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "QUEROJA25",
+      "terms": "25% OFF; compra mínima de R$ 1; desconto máximo de R$ 500; itens selecionados. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T13:05:56.000Z",
+      "freshUntil": "2026-11-30T19:05:56.000Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "MAISPORMENOS25",
+      "terms": "25% OFF; compra mínima de R$ 1; desconto máximo de R$ 500; itens selecionados. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T13:05:56.000Z",
+      "freshUntil": "2026-11-30T19:05:56.000Z",
+      "testedInCart": false,
+      "minTotalCents": 100
     }
   ]
 }
