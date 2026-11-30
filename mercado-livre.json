@@ -3,11 +3,28 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-11-30",
-  "checkedAt": "2026-11-30T16:57:39.000Z",
-  "generatedAt": "2026-11-30T16:57:46.107Z",
-  "freshUntil": "2026-11-30T22:57:39.000Z",
+  "checkedAt": "2026-11-30T18:06:54.000Z",
+  "generatedAt": "2026-11-30T18:07:07.656Z",
+  "freshUntil": "2026-12-01T00:06:54.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "KEKMELI",
+      "terms": "R$ 150 OFF; compra mínima de R$ 1.099. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T18:06:54.000Z",
+      "freshUntil": "2026-12-01T00:06:54.000Z",
+      "testedInCart": false,
+      "minTotalCents": 109900
+    },
+    {
+      "code": "7HCMELI",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-11-30T18:06:54.000Z",
+      "freshUntil": "2026-12-01T00:06:54.000Z",
+      "testedInCart": false
+    },
     {
       "code": "MELIHAZ",
       "terms": "15% OFF. Mínimo e teto não informados.\n\nCondições da publicação (código 1 de 8): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias/vendedores, região, conta/app/primeira compra, pagamento, frete, limites de uso e vigência não informados, salvo indicações acima.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
