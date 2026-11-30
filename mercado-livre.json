@@ -3,19 +3,18 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-11-30",
-  "checkedAt": "2026-11-30T20:47:30.000Z",
-  "generatedAt": "2026-11-30T20:47:35.668Z",
-  "freshUntil": "2026-12-01T02:47:30.000Z",
+  "checkedAt": "2026-11-30T23:04:12.000Z",
+  "generatedAt": "2026-11-30T23:05:22.077Z",
+  "freshUntil": "2026-12-01T02:59:59.999Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "CYBERMODA",
-      "terms": "15% OFF; compra mínima de R$ 59. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em Moda, em compras a partir de R$59. Desconto máximo: R$15.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeito à disponibilidade. Vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-11-30T20:47:30.000Z",
-      "freshUntil": "2026-12-01T02:47:30.000Z",
-      "testedInCart": false,
-      "minTotalCents": 5900
+      "observedAt": "2026-11-30T23:04:12.000Z",
+      "freshUntil": "2026-12-01T02:59:59.999Z",
+      "testedInCart": false
     },
     {
       "code": "CYBERCONSTRUCAO",
