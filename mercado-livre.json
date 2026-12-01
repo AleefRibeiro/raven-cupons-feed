@@ -3,9 +3,66 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-01",
-  "checkedAt": "2026-12-01T13:56:46.000Z",
-  "generatedAt": "2026-12-01T19:57:05.075Z",
-  "freshUntil": "2026-12-01T19:56:46.000Z",
-  "status": "stale",
-  "coupons": []
+  "checkedAt": "2026-12-01T23:05:08.000Z",
+  "generatedAt": "2026-12-01T23:05:13.659Z",
+  "freshUntil": "2026-12-02T02:59:59.999Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "MAISPORMENOS30",
+      "terms": "30% OFF.\n\nCondições da publicação (código 1 de 7): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Mínimo, teto, categorias/vendedores, região, app, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-01T23:05:08.000Z",
+      "freshUntil": "2026-12-02T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "PEGUEISEU25",
+      "terms": "25% OFF.\n\nCondições da publicação (código 2 de 7): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Mínimo, teto, categorias/vendedores, região, app, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-01T23:05:08.000Z",
+      "freshUntil": "2026-12-02T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "OFFPRAVC25",
+      "terms": "25% OFF.\n\nCondições da publicação (código 3 de 7): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Mínimo, teto, categorias/vendedores, região, app, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-01T23:05:08.000Z",
+      "freshUntil": "2026-12-02T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "PEGAESSA25",
+      "terms": "25% OFF.\n\nCondições da publicação (código 4 de 7): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Mínimo, teto, categorias/vendedores, região, app, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-01T23:05:08.000Z",
+      "freshUntil": "2026-12-02T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "COMMELI30",
+      "terms": "30% OFF.\n\nCondições da publicação (código 5 de 7): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Mínimo, teto, categorias/vendedores, região, app, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-01T23:05:08.000Z",
+      "freshUntil": "2026-12-02T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "BOMDEMAIS30",
+      "terms": "30% OFF.\n\nCondições da publicação (código 6 de 7): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Mínimo, teto, categorias/vendedores, região, app, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-01T23:05:08.000Z",
+      "freshUntil": "2026-12-02T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "LEVEAGORA35",
+      "terms": "35% OFF.\n\nCondições da publicação (código 7 de 7): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Mínimo, teto, categorias/vendedores, região, app, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-01T23:05:08.000Z",
+      "freshUntil": "2026-12-02T02:59:59.999Z",
+      "testedInCart": false
+    }
+  ]
 }
