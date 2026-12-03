@@ -4,18 +4,10 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-02",
   "checkedAt": "2026-12-02T20:02:09.000Z",
-  "generatedAt": "2026-12-02T20:02:18.989Z",
+  "generatedAt": "2026-12-03T01:59:05.677Z",
   "freshUntil": "2026-12-03T02:02:09.000Z",
   "status": "fresh",
   "coupons": [
-    {
-      "code": "TECHMELI",
-      "terms": "R$250 OFF em compras a partir de R$2.299.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeito à disponibilidade. Categorias, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-02T20:02:09.000Z",
-      "freshUntil": "2026-12-03T02:02:09.000Z",
-      "testedInCart": false
-    },
     {
       "code": "CASAELUZ",
       "terms": "10% OFF em Tecnologia e Eletrodomésticos, a partir de R$199. Desconto máximo: R$150.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
@@ -38,6 +30,14 @@
       "expiresAt": null,
       "observedAt": "2026-12-02T14:02:23.000Z",
       "freshUntil": "2026-12-02T20:02:23.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "TECHMELI",
+      "terms": "R$250 OFF em compras a partir de R$2.299.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeito à disponibilidade. Categorias, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-02T20:02:09.000Z",
+      "freshUntil": "2026-12-03T02:02:09.000Z",
       "testedInCart": false
     }
   ]
