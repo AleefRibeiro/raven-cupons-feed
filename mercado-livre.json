@@ -3,42 +3,41 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-03",
-  "checkedAt": "2026-12-03T12:23:22.000Z",
-  "generatedAt": "2026-12-03T12:24:00.201Z",
-  "freshUntil": "2026-12-03T18:23:22.000Z",
+  "checkedAt": "2026-12-03T14:04:53.000Z",
+  "generatedAt": "2026-12-03T14:04:59.639Z",
+  "freshUntil": "2026-12-03T20:04:53.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "IKMELI",
-      "terms": "R$ 40 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$40 OFF em compras a partir de R$399.\n\nCondições da publicação (código 1 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-03T12:23:22.000Z",
-      "freshUntil": "2026-12-03T18:23:22.000Z",
-      "testedInCart": false,
-      "minTotalCents": 39900
+      "observedAt": "2026-12-03T14:04:53.000Z",
+      "freshUntil": "2026-12-03T20:04:53.000Z",
+      "testedInCart": false
     },
     {
       "code": "MELIMX",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Lojas Oficiais. Compra mínima e desconto máximo não informados.\n\nCondições da publicação (código 2 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-03T12:23:22.000Z",
-      "freshUntil": "2026-12-03T18:23:22.000Z",
+      "observedAt": "2026-12-03T14:04:53.000Z",
+      "freshUntil": "2026-12-03T20:04:53.000Z",
       "testedInCart": false
     },
     {
       "code": "CASAMELI",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Tecnologia e Eletrodomésticos. Desconto máximo: R$150. Compra mínima não informada.\n\nCondições da publicação (código 3 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-03T12:23:22.000Z",
-      "freshUntil": "2026-12-03T18:23:22.000Z",
+      "observedAt": "2026-12-03T14:04:53.000Z",
+      "freshUntil": "2026-12-03T20:04:53.000Z",
       "testedInCart": false
     },
     {
       "code": "CONECTAMELI",
-      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "8% OFF em Tecnologia e Eletrodomésticos. Desconto máximo: R$100. Compra mínima não informada.\n\nCondições da publicação (código 4 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-03T12:23:22.000Z",
-      "freshUntil": "2026-12-03T18:23:22.000Z",
+      "observedAt": "2026-12-03T14:04:53.000Z",
+      "freshUntil": "2026-12-03T20:04:53.000Z",
       "testedInCart": false
     }
   ]
