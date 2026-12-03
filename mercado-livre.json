@@ -3,9 +3,43 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-03",
-  "checkedAt": null,
-  "generatedAt": "2026-12-03T03:00:58.076Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-03T12:23:22.000Z",
+  "generatedAt": "2026-12-03T12:24:00.201Z",
+  "freshUntil": "2026-12-03T18:23:22.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "IKMELI",
+      "terms": "R$ 40 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-03T12:23:22.000Z",
+      "freshUntil": "2026-12-03T18:23:22.000Z",
+      "testedInCart": false,
+      "minTotalCents": 39900
+    },
+    {
+      "code": "MELIMX",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-03T12:23:22.000Z",
+      "freshUntil": "2026-12-03T18:23:22.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "CASAMELI",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-03T12:23:22.000Z",
+      "freshUntil": "2026-12-03T18:23:22.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "CONECTAMELI",
+      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-03T12:23:22.000Z",
+      "freshUntil": "2026-12-03T18:23:22.000Z",
+      "testedInCart": false
+    }
+  ]
 }
