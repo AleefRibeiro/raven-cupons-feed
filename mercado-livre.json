@@ -3,11 +3,20 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-03",
-  "checkedAt": "2026-12-03T14:05:00.000Z",
-  "generatedAt": "2026-12-03T14:05:10.436Z",
-  "freshUntil": "2026-12-03T20:05:00.000Z",
+  "checkedAt": "2026-12-03T15:26:52.000Z",
+  "generatedAt": "2026-12-03T15:27:43.710Z",
+  "freshUntil": "2026-12-03T21:26:52.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "EEMELI",
+      "terms": "15% OFF; compra mínima de R$ 200. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-03T15:26:52.000Z",
+      "freshUntil": "2026-12-03T21:26:52.000Z",
+      "testedInCart": false,
+      "minTotalCents": 20000
+    },
     {
       "code": "IKMELI",
       "terms": "R$40 OFF em compras a partir de R$399.\n\nCondições da publicação (código 1 de 4): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
