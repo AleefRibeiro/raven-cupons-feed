@@ -3,28 +3,26 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-03",
-  "checkedAt": "2026-12-03T16:48:14.000Z",
-  "generatedAt": "2026-12-03T16:49:22.000Z",
-  "freshUntil": "2026-12-03T22:48:14.000Z",
+  "checkedAt": "2026-12-03T16:58:29.000Z",
+  "generatedAt": "2026-12-03T16:58:34.927Z",
+  "freshUntil": "2026-12-03T22:58:29.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "TVMELI",
-      "terms": "R$ 200 OFF; compra mínima de R$ 1.599. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$200 OFF em Celulares, PCs e Tecnologia, em compras a partir de R$1.599.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias do EEMELI, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-03T16:48:14.000Z",
-      "freshUntil": "2026-12-03T22:48:14.000Z",
-      "testedInCart": false,
-      "minTotalCents": 159900
+      "observedAt": "2026-12-03T16:58:29.000Z",
+      "freshUntil": "2026-12-03T22:58:29.000Z",
+      "testedInCart": false
     },
     {
       "code": "EEMELI",
-      "terms": "15% OFF; compra mínima de R$ 200. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em compras a partir de R$200. Desconto máximo: R$80.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias do EEMELI, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-03T15:26:52.000Z",
-      "freshUntil": "2026-12-03T21:26:52.000Z",
-      "testedInCart": false,
-      "minTotalCents": 20000
+      "observedAt": "2026-12-03T16:58:29.000Z",
+      "freshUntil": "2026-12-03T22:58:29.000Z",
+      "testedInCart": false
     },
     {
       "code": "IKMELI",
