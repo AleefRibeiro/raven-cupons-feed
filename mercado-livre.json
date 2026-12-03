@@ -3,11 +3,20 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-03",
-  "checkedAt": "2026-12-03T15:26:52.000Z",
-  "generatedAt": "2026-12-03T15:27:43.710Z",
-  "freshUntil": "2026-12-03T21:26:52.000Z",
+  "checkedAt": "2026-12-03T16:48:14.000Z",
+  "generatedAt": "2026-12-03T16:49:22.000Z",
+  "freshUntil": "2026-12-03T22:48:14.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "TVMELI",
+      "terms": "R$ 200 OFF; compra mínima de R$ 1.599. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-03T16:48:14.000Z",
+      "freshUntil": "2026-12-03T22:48:14.000Z",
+      "testedInCart": false,
+      "minTotalCents": 159900
+    },
     {
       "code": "EEMELI",
       "terms": "15% OFF; compra mínima de R$ 200. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
