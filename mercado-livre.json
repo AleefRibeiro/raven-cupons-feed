@@ -4,7 +4,7 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-04",
   "checkedAt": "2026-12-04T13:56:28.000Z",
-  "generatedAt": "2026-12-04T13:56:29.986Z",
+  "generatedAt": "2026-12-04T18:18:43.255Z",
   "freshUntil": "2026-12-04T19:56:28.000Z",
   "status": "fresh",
   "coupons": [
@@ -33,14 +33,6 @@
       "testedInCart": false
     },
     {
-      "code": "PROMOTECHCASA",
-      "terms": "10% OFF em Tecnologia e Eletrodomésticos, em compras a partir de R$199. Desconto máximo: R$150.\n\nCondições da publicação (código 7 de 12): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias não descritas, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-04T13:56:28.000Z",
-      "freshUntil": "2026-12-04T19:56:28.000Z",
-      "testedInCart": false
-    },
-    {
       "code": "MUNDOINFANTIL",
       "terms": "12% OFF em Brinquedos. Compra mínima e desconto máximo não informados.\n\nCondições da publicação (código 4 de 12): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias não descritas, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
@@ -59,6 +51,14 @@
     {
       "code": "CUIDADOESSENCIAL",
       "terms": "10% OFF em Saúde. Compra mínima e desconto máximo não informados.\n\nCondições da publicação (código 6 de 12): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias não descritas, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T13:56:28.000Z",
+      "freshUntil": "2026-12-04T19:56:28.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "PROMOTECHCASA",
+      "terms": "10% OFF em Tecnologia e Eletrodomésticos, em compras a partir de R$199. Desconto máximo: R$150.\n\nCondições da publicação (código 7 de 12): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias não descritas, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
       "observedAt": "2026-12-04T13:56:28.000Z",
       "freshUntil": "2026-12-04T19:56:28.000Z",
