@@ -3,11 +3,43 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-04",
-  "checkedAt": "2026-12-04T13:56:28.000Z",
-  "generatedAt": "2026-12-04T18:18:43.255Z",
-  "freshUntil": "2026-12-04T19:56:28.000Z",
+  "checkedAt": "2026-12-04T18:40:06.000Z",
+  "generatedAt": "2026-12-04T18:41:04.809Z",
+  "freshUntil": "2026-12-05T00:40:06.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "M4MELI",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T18:40:06.000Z",
+      "freshUntil": "2026-12-05T00:40:06.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIF6",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T18:40:06.000Z",
+      "freshUntil": "2026-12-05T00:40:06.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MUNDOINFANTIL",
+      "terms": "12% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T18:40:06.000Z",
+      "freshUntil": "2026-12-05T00:40:06.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "CUIDADOESSENCIAL",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T18:40:06.000Z",
+      "freshUntil": "2026-12-05T00:40:06.000Z",
+      "testedInCart": false
+    },
     {
       "code": "MELIQJ",
       "terms": "R$100 OFF em compras a partir de R$999.\n\nCondições da publicação (código 1 de 12): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias não descritas, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
@@ -33,24 +65,8 @@
       "testedInCart": false
     },
     {
-      "code": "MUNDOINFANTIL",
-      "terms": "12% OFF em Brinquedos. Compra mínima e desconto máximo não informados.\n\nCondições da publicação (código 4 de 12): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias não descritas, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-04T13:56:28.000Z",
-      "freshUntil": "2026-12-04T19:56:28.000Z",
-      "testedInCart": false
-    },
-    {
       "code": "OBRAPRO",
       "terms": "10% OFF em produtos para Casa. Compra mínima e desconto máximo não informados.\n\nCondições da publicação (código 5 de 12): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias não descritas, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-04T13:56:28.000Z",
-      "freshUntil": "2026-12-04T19:56:28.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "CUIDADOESSENCIAL",
-      "terms": "10% OFF em Saúde. Compra mínima e desconto máximo não informados.\n\nCondições da publicação (código 6 de 12): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Categorias não descritas, vigência, limite de usos, pagamento, frete e demais condições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
       "observedAt": "2026-12-04T13:56:28.000Z",
       "freshUntil": "2026-12-04T19:56:28.000Z",
