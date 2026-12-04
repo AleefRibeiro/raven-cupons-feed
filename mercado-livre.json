@@ -3,9 +3,69 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-04",
-  "checkedAt": null,
-  "generatedAt": "2026-12-04T03:01:00.592Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-04T12:17:35.000Z",
+  "generatedAt": "2026-12-04T12:18:23.224Z",
+  "freshUntil": "2026-12-04T18:17:35.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "MELIQJ",
+      "terms": "R$ 100 OFF; compra mínima de R$ 999. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T12:17:35.000Z",
+      "freshUntil": "2026-12-04T18:17:35.000Z",
+      "testedInCart": false,
+      "minTotalCents": 99900
+    },
+    {
+      "code": "6OMELI",
+      "terms": "R$ 40 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T12:17:35.000Z",
+      "freshUntil": "2026-12-04T18:17:35.000Z",
+      "testedInCart": false,
+      "minTotalCents": 39900
+    },
+    {
+      "code": "WJMELI",
+      "terms": "R$ 20 OFF; compra mínima de R$ 119. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T12:17:35.000Z",
+      "freshUntil": "2026-12-04T18:17:35.000Z",
+      "testedInCart": false,
+      "minTotalCents": 11900
+    },
+    {
+      "code": "PROMOTECHCASA",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T12:17:35.000Z",
+      "freshUntil": "2026-12-04T18:17:35.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MUNDOINFANTIL",
+      "terms": "12% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T12:17:35.000Z",
+      "freshUntil": "2026-12-04T18:17:35.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "OBRAPRO",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T12:17:35.000Z",
+      "freshUntil": "2026-12-04T18:17:35.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "CUIDADOESSENCIAL",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-04T12:17:35.000Z",
+      "freshUntil": "2026-12-04T18:17:35.000Z",
+      "testedInCart": false
+    }
+  ]
 }
