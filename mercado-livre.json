@@ -3,9 +3,59 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-05",
-  "checkedAt": null,
-  "generatedAt": "2026-12-05T03:00:09.481Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-05T12:29:41.000Z",
+  "generatedAt": "2026-12-05T12:31:39.534Z",
+  "freshUntil": "2026-12-05T18:29:41.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "MELI2E",
+      "terms": "R$ 40 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T12:29:41.000Z",
+      "freshUntil": "2026-12-05T18:29:41.000Z",
+      "testedInCart": false,
+      "minTotalCents": 39900
+    },
+    {
+      "code": "LARCONECTADO",
+      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T12:29:41.000Z",
+      "freshUntil": "2026-12-05T18:29:41.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIAP",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T12:29:41.000Z",
+      "freshUntil": "2026-12-05T18:29:41.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIXV",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T12:29:41.000Z",
+      "freshUntil": "2026-12-05T18:29:41.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MUNDOINFANTIL",
+      "terms": "12% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T12:29:41.000Z",
+      "freshUntil": "2026-12-05T18:29:41.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "CUIDADOESSENCIAL",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T12:29:41.000Z",
+      "freshUntil": "2026-12-05T18:29:41.000Z",
+      "testedInCart": false
+    }
+  ]
 }
