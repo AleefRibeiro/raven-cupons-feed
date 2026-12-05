@@ -3,22 +3,54 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-05",
-  "checkedAt": "2026-12-05T14:06:01.000Z",
-  "generatedAt": "2026-12-05T14:06:09.389Z",
-  "freshUntil": "2026-12-05T20:06:01.000Z",
+  "checkedAt": "2026-12-05T18:34:33.000Z",
+  "generatedAt": "2026-12-05T18:34:53.182Z",
+  "freshUntil": "2026-12-06T00:34:33.000Z",
   "status": "fresh",
   "coupons": [
     {
-      "code": "MELI2E",
-      "terms": "R$40 OFF em compras a partir de R$399.\n\nCondições da publicação (código 1 de 6): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "code": "GMMELI",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
       "expiresAt": null,
-      "observedAt": "2026-12-05T14:06:01.000Z",
-      "freshUntil": "2026-12-05T20:06:01.000Z",
+      "observedAt": "2026-12-05T18:34:33.000Z",
+      "freshUntil": "2026-12-06T00:34:33.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELI7A",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T18:34:33.000Z",
+      "freshUntil": "2026-12-06T00:34:33.000Z",
       "testedInCart": false
     },
     {
       "code": "LARCONECTADO",
-      "terms": "8% OFF em Tecnologia e Eletrodomésticos; desconto máximo de R$100. Compra mínima não informada.\n\nCondições da publicação (código 2 de 6): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T18:34:33.000Z",
+      "freshUntil": "2026-12-06T00:34:33.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MUNDOINFANTIL",
+      "terms": "12% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T18:34:33.000Z",
+      "freshUntil": "2026-12-06T00:34:33.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "CUIDADOESSENCIAL",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-05T18:34:33.000Z",
+      "freshUntil": "2026-12-06T00:34:33.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELI2E",
+      "terms": "R$40 OFF em compras a partir de R$399.\n\nCondições da publicação (código 1 de 6): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
       "observedAt": "2026-12-05T14:06:01.000Z",
       "freshUntil": "2026-12-05T20:06:01.000Z",
@@ -35,22 +67,6 @@
     {
       "code": "MELIXV",
       "terms": "10% OFF em Lojas Oficiais. Compra mínima e teto não informados.\n\nCondições da publicação (código 4 de 6): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-05T14:06:01.000Z",
-      "freshUntil": "2026-12-05T20:06:01.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "MUNDOINFANTIL",
-      "terms": "12% OFF em Brinquedos. Compra mínima e teto não informados.\n\nCondições da publicação (código 5 de 6): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-05T14:06:01.000Z",
-      "freshUntil": "2026-12-05T20:06:01.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "CUIDADOESSENCIAL",
-      "terms": "10% OFF em Saúde. Compra mínima e teto não informados.\n\nCondições da publicação (código 6 de 6): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
       "observedAt": "2026-12-05T14:06:01.000Z",
       "freshUntil": "2026-12-05T20:06:01.000Z",
