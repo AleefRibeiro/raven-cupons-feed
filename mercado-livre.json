@@ -3,25 +3,25 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-05",
-  "checkedAt": "2026-12-05T18:34:33.000Z",
-  "generatedAt": "2026-12-05T18:34:53.182Z",
-  "freshUntil": "2026-12-06T00:34:33.000Z",
+  "checkedAt": "2026-12-05T20:04:59.000Z",
+  "generatedAt": "2026-12-05T20:05:02.086Z",
+  "freshUntil": "2026-12-06T02:04:59.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "GMMELI",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em produtos com Entrega Full. Compra mínima e teto não informados.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-05T18:34:33.000Z",
-      "freshUntil": "2026-12-06T00:34:33.000Z",
+      "observedAt": "2026-12-05T20:04:59.000Z",
+      "freshUntil": "2026-12-06T02:04:59.000Z",
       "testedInCart": false
     },
     {
       "code": "MELI7A",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em itens para Bebês e Pets. Compra mínima e teto não informados.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-05T18:34:33.000Z",
-      "freshUntil": "2026-12-06T00:34:33.000Z",
+      "observedAt": "2026-12-05T20:04:59.000Z",
+      "freshUntil": "2026-12-06T02:04:59.000Z",
       "testedInCart": false
     },
     {
