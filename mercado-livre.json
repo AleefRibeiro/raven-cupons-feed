@@ -3,11 +3,29 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-06",
-  "checkedAt": "2026-12-06T13:59:24.000Z",
-  "generatedAt": "2026-12-06T13:59:31.392Z",
-  "freshUntil": "2026-12-06T19:59:24.000Z",
+  "checkedAt": "2026-12-06T16:39:04.000Z",
+  "generatedAt": "2026-12-06T16:39:47.195Z",
+  "freshUntil": "2026-12-06T22:39:04.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "0PMELI",
+      "terms": "10% OFF; compra mínima de R$ 999. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-06T16:39:04.000Z",
+      "freshUntil": "2026-12-06T22:39:04.000Z",
+      "testedInCart": false,
+      "minTotalCents": 99900
+    },
+    {
+      "code": "MELI2A",
+      "terms": "15% OFF; compra mínima de R$ 299. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-06T16:39:04.000Z",
+      "freshUntil": "2026-12-06T22:39:04.000Z",
+      "testedInCart": false,
+      "minTotalCents": 29900
+    },
     {
       "code": "9EMELI",
       "terms": "R$150 OFF em Móveis, em compras a partir de R$899.\n\nCondições da publicação (código 3 de 6): Divulgados no Gearhead Ofertas\n\nOFFSEMPREML e PROMOTECH foram divulgados como alternativas; use um deles. Somente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
