@@ -4,7 +4,7 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-06",
   "checkedAt": "2026-12-06T17:02:46.000Z",
-  "generatedAt": "2026-12-06T17:02:50.154Z",
+  "generatedAt": "2026-12-06T18:12:51.686Z",
   "freshUntil": "2026-12-06T23:02:46.000Z",
   "status": "fresh",
   "coupons": [
@@ -22,6 +22,22 @@
       "expiresAt": null,
       "observedAt": "2026-12-06T17:02:46.000Z",
       "freshUntil": "2026-12-06T23:02:46.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "OFFSEMPREML",
+      "terms": "8% OFF em Tecnologia e Eletrodomésticos; desconto máximo de R$100. Compra mínima não informada.\n\nCondições da publicação (código 1 de 6): Divulgados no Gearhead Ofertas\n\nOFFSEMPREML e PROMOTECH foram divulgados como alternativas; use um deles. Somente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-06T13:59:24.000Z",
+      "freshUntil": "2026-12-06T19:59:24.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "PROMOTECH",
+      "terms": "8% OFF em Tecnologia e Eletrodomésticos; desconto máximo de R$100. Compra mínima não informada.\n\nCondições da publicação (código 2 de 6): Divulgados no Gearhead Ofertas\n\nOFFSEMPREML e PROMOTECH foram divulgados como alternativas; use um deles. Somente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-06T13:59:24.000Z",
+      "freshUntil": "2026-12-06T19:59:24.000Z",
       "testedInCart": false
     },
     {
@@ -51,22 +67,6 @@
     {
       "code": "CUIDADOESSENCIAL",
       "terms": "10% OFF em Saúde. Compra mínima e teto não informados.\n\nCondições da publicação (código 6 de 6): Divulgados no Gearhead Ofertas\n\nOFFSEMPREML e PROMOTECH foram divulgados como alternativas; use um deles. Somente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-06T13:59:24.000Z",
-      "freshUntil": "2026-12-06T19:59:24.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "OFFSEMPREML",
-      "terms": "8% OFF em Tecnologia e Eletrodomésticos; desconto máximo de R$100. Compra mínima não informada.\n\nCondições da publicação (código 1 de 6): Divulgados no Gearhead Ofertas\n\nOFFSEMPREML e PROMOTECH foram divulgados como alternativas; use um deles. Somente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-06T13:59:24.000Z",
-      "freshUntil": "2026-12-06T19:59:24.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "PROMOTECH",
-      "terms": "8% OFF em Tecnologia e Eletrodomésticos; desconto máximo de R$100. Compra mínima não informada.\n\nCondições da publicação (código 2 de 6): Divulgados no Gearhead Ofertas\n\nOFFSEMPREML e PROMOTECH foram divulgados como alternativas; use um deles. Somente itens/contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
       "observedAt": "2026-12-06T13:59:24.000Z",
       "freshUntil": "2026-12-06T19:59:24.000Z",
