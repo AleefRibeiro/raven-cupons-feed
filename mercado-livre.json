@@ -4,34 +4,10 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-07",
   "checkedAt": "2026-12-07T14:05:59.000Z",
-  "generatedAt": "2026-12-07T18:53:38.884Z",
+  "generatedAt": "2026-12-07T19:16:00.143Z",
   "freshUntil": "2026-12-07T20:05:59.000Z",
   "status": "fresh",
   "coupons": [
-    {
-      "code": "OFERTANACOMPRA",
-      "terms": "30% OFF em seleção de vendedores (lista 2); mínimo R$1, teto R$500.\n\nCondições da publicação (código 13 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-07T14:05:59.000Z",
-      "freshUntil": "2026-12-07T20:05:59.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "ECONOMIACOMMELI",
-      "terms": "25% OFF em seleção de vendedores (lista 3); mínimo R$1, teto R$500.\n\nCondições da publicação (código 14 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-07T14:05:59.000Z",
-      "freshUntil": "2026-12-07T20:05:59.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "MAISOFERTAS20",
-      "terms": "20% OFF em seleção de vendedores (lista 4); mínimo R$1, teto R$500.\n\nCondições da publicação (código 15 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-07T14:05:59.000Z",
-      "freshUntil": "2026-12-07T20:05:59.000Z",
-      "testedInCart": false
-    },
     {
       "code": "UDMELI",
       "terms": "R$40 OFF em compras a partir de R$399.\n\nCondições da publicação (código 1 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
@@ -123,6 +99,30 @@
     {
       "code": "CUPOMRELAMPAGO",
       "terms": "30% OFF em seleção de vendedores (lista 1); sem valor mínimo, teto R$500.\n\nCondições da publicação (código 12 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T14:05:59.000Z",
+      "freshUntil": "2026-12-07T20:05:59.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "OFERTANACOMPRA",
+      "terms": "30% OFF em seleção de vendedores (lista 2); mínimo R$1, teto R$500.\n\nCondições da publicação (código 13 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T14:05:59.000Z",
+      "freshUntil": "2026-12-07T20:05:59.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "ECONOMIACOMMELI",
+      "terms": "25% OFF em seleção de vendedores (lista 3); mínimo R$1, teto R$500.\n\nCondições da publicação (código 14 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T14:05:59.000Z",
+      "freshUntil": "2026-12-07T20:05:59.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MAISOFERTAS20",
+      "terms": "20% OFF em seleção de vendedores (lista 4); mínimo R$1, teto R$500.\n\nCondições da publicação (código 15 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
       "observedAt": "2026-12-07T14:05:59.000Z",
       "freshUntil": "2026-12-07T20:05:59.000Z",
