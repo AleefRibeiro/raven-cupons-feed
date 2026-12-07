@@ -3,11 +3,92 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-07",
-  "checkedAt": "2026-12-07T12:09:22.000Z",
-  "generatedAt": "2026-12-07T12:10:30.243Z",
-  "freshUntil": "2026-12-07T18:09:22.000Z",
+  "checkedAt": "2026-12-07T12:52:34.000Z",
+  "generatedAt": "2026-12-07T12:53:04.204Z",
+  "freshUntil": "2026-12-07T18:52:34.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "PROMOMELI",
+      "terms": "8% OFF; compra mínima de R$ 199; desconto máximo de R$ 100. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T12:52:34.000Z",
+      "freshUntil": "2026-12-07T18:52:34.000Z",
+      "testedInCart": false,
+      "minTotalCents": 19900
+    },
+    {
+      "code": "OFERTATECHCASA",
+      "terms": "10% OFF; compra mínima de R$ 199; desconto máximo de R$ 150. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T12:52:34.000Z",
+      "freshUntil": "2026-12-07T18:52:34.000Z",
+      "testedInCart": false,
+      "minTotalCents": 19900
+    },
+    {
+      "code": "CANTONOVO",
+      "terms": "8% OFF; compra mínima de R$ 129; desconto máximo de R$ 30. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T12:52:34.000Z",
+      "freshUntil": "2026-12-07T18:52:34.000Z",
+      "testedInCart": false,
+      "minTotalCents": 12900
+    },
+    {
+      "code": "LOOKDODIA",
+      "terms": "10% OFF; compra mínima de R$ 79; desconto máximo de R$ 30. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T12:52:34.000Z",
+      "freshUntil": "2026-12-07T18:52:34.000Z",
+      "testedInCart": false,
+      "minTotalCents": 7900
+    },
+    {
+      "code": "PELEILUMINADA",
+      "terms": "10% OFF; compra mínima de R$ 129; desconto máximo de R$ 20. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T12:52:34.000Z",
+      "freshUntil": "2026-12-07T18:52:34.000Z",
+      "testedInCart": false,
+      "minTotalCents": 12900
+    },
+    {
+      "code": "HORADABRINCADEIRA",
+      "terms": "12% OFF; compra mínima de R$ 129; desconto máximo de R$ 50. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T12:52:34.000Z",
+      "freshUntil": "2026-12-07T18:52:34.000Z",
+      "testedInCart": false,
+      "minTotalCents": 12900
+    },
+    {
+      "code": "VIDASAUDAVEL",
+      "terms": "10% OFF; compra mínima de R$ 129; desconto máximo de R$ 50. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T12:52:34.000Z",
+      "freshUntil": "2026-12-07T18:52:34.000Z",
+      "testedInCart": false,
+      "minTotalCents": 12900
+    },
+    {
+      "code": "BASEFORTE",
+      "terms": "12% OFF; compra mínima de R$ 129; desconto máximo de R$ 40. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T12:52:34.000Z",
+      "freshUntil": "2026-12-07T18:52:34.000Z",
+      "testedInCart": false,
+      "minTotalCents": 12900
+    },
+    {
+      "code": "GARAGEMPRO",
+      "terms": "8% OFF; compra mínima de R$ 129; desconto máximo de R$ 30. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T12:52:34.000Z",
+      "freshUntil": "2026-12-07T18:52:34.000Z",
+      "testedInCart": false,
+      "minTotalCents": 12900
+    },
     {
       "code": "UDMELI",
       "terms": "R$ 40 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
@@ -18,32 +99,8 @@
       "minTotalCents": 39900
     },
     {
-      "code": "OFERTATECHCASA",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-07T12:09:22.000Z",
-      "freshUntil": "2026-12-07T18:09:22.000Z",
-      "testedInCart": false
-    },
-    {
       "code": "0UMELI",
       "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-07T12:09:22.000Z",
-      "freshUntil": "2026-12-07T18:09:22.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "VIDASAUDAVEL",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-07T12:09:22.000Z",
-      "freshUntil": "2026-12-07T18:09:22.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "PROMOMELI",
-      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
       "expiresAt": null,
       "observedAt": "2026-12-07T12:09:22.000Z",
       "freshUntil": "2026-12-07T18:09:22.000Z",
