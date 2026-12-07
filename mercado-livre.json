@@ -4,7 +4,7 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-07",
   "checkedAt": "2026-12-07T14:05:59.000Z",
-  "generatedAt": "2026-12-07T14:06:12.600Z",
+  "generatedAt": "2026-12-07T18:53:38.884Z",
   "freshUntil": "2026-12-07T20:05:59.000Z",
   "status": "fresh",
   "coupons": [
@@ -27,6 +27,22 @@
     {
       "code": "MAISOFERTAS20",
       "terms": "20% OFF em seleção de vendedores (lista 4); mínimo R$1, teto R$500.\n\nCondições da publicação (código 15 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T14:05:59.000Z",
+      "freshUntil": "2026-12-07T20:05:59.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "UDMELI",
+      "terms": "R$40 OFF em compras a partir de R$399.\n\nCondições da publicação (código 1 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T14:05:59.000Z",
+      "freshUntil": "2026-12-07T20:05:59.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "0UMELI",
+      "terms": "10% OFF em Esportes; desconto máximo de R$150. Compra mínima não informada.\n\nCondições da publicação (código 2 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
       "observedAt": "2026-12-07T14:05:59.000Z",
       "freshUntil": "2026-12-07T20:05:59.000Z",
@@ -99,22 +115,6 @@
     {
       "code": "GARAGEMPRO",
       "terms": "8% OFF em Autopeças; mínimo R$129, teto R$30.\n\nCondições da publicação (código 11 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-07T14:05:59.000Z",
-      "freshUntil": "2026-12-07T20:05:59.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "UDMELI",
-      "terms": "R$40 OFF em compras a partir de R$399.\n\nCondições da publicação (código 1 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-07T14:05:59.000Z",
-      "freshUntil": "2026-12-07T20:05:59.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "0UMELI",
-      "terms": "10% OFF em Esportes; desconto máximo de R$150. Compra mínima não informada.\n\nCondições da publicação (código 2 de 15): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens, vendedores e contas elegíveis; confirme a aceitação no carrinho. Sujeitos à disponibilidade. Vigência, quantidade de usos e demais condições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
       "observedAt": "2026-12-07T14:05:59.000Z",
       "freshUntil": "2026-12-07T20:05:59.000Z",
