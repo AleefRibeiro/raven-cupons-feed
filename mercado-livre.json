@@ -3,11 +3,38 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-07",
-  "checkedAt": "2026-12-07T12:52:34.000Z",
-  "generatedAt": "2026-12-07T12:53:04.204Z",
-  "freshUntil": "2026-12-07T18:52:34.000Z",
+  "checkedAt": "2026-12-07T13:15:29.000Z",
+  "generatedAt": "2026-12-07T13:17:22.664Z",
+  "freshUntil": "2026-12-07T19:15:29.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "OFERTANACOMPRA",
+      "terms": "30% OFF; compra mínima de R$ 1; desconto máximo de R$ 500. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T13:15:29.000Z",
+      "freshUntil": "2026-12-07T19:15:29.000Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "ECONOMIACOMMELI",
+      "terms": "25% OFF; compra mínima de R$ 1; desconto máximo de R$ 500. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T13:15:29.000Z",
+      "freshUntil": "2026-12-07T19:15:29.000Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "MAISOFERTAS20",
+      "terms": "20% OFF; compra mínima de R$ 1; desconto máximo de R$ 500. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-07T13:15:29.000Z",
+      "freshUntil": "2026-12-07T19:15:29.000Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
     {
       "code": "PROMOMELI",
       "terms": "8% OFF; compra mínima de R$ 199; desconto máximo de R$ 100. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
