@@ -3,9 +3,50 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-08",
-  "checkedAt": null,
-  "generatedAt": "2026-12-08T03:01:56.744Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-08T13:27:53.000Z",
+  "generatedAt": "2026-12-08T13:28:06.666Z",
+  "freshUntil": "2026-12-08T19:27:53.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "OFFPRATECHCASA",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T13:27:53.000Z",
+      "freshUntil": "2026-12-08T19:27:53.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "OFERTAS",
+      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T13:27:53.000Z",
+      "freshUntil": "2026-12-08T19:27:53.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "USMELI",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T13:27:53.000Z",
+      "freshUntil": "2026-12-08T19:27:53.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIIY",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T13:27:53.000Z",
+      "freshUntil": "2026-12-08T19:27:53.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "VIDASAUDAVEL",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T13:27:53.000Z",
+      "freshUntil": "2026-12-08T19:27:53.000Z",
+      "testedInCart": false
+    }
+  ]
 }
