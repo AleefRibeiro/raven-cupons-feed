@@ -4,7 +4,7 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-08",
   "checkedAt": "2026-12-08T18:15:28.000Z",
-  "generatedAt": "2026-12-08T18:16:17.326Z",
+  "generatedAt": "2026-12-08T19:29:22.977Z",
   "freshUntil": "2026-12-09T00:15:28.000Z",
   "status": "fresh",
   "coupons": [
@@ -67,14 +67,6 @@
       "testedInCart": false
     },
     {
-      "code": "VIDASAUDAVEL",
-      "terms": "10% OFF em Saúde. Mínimo e teto não informados.\n\nCondições da publicação (código 7 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-08T14:05:25.000Z",
-      "freshUntil": "2026-12-08T20:05:25.000Z",
-      "testedInCart": false
-    },
-    {
       "code": "HORADABRINCADEIRA",
       "terms": "12% OFF em Brinquedos. Mínimo e teto não informados.\n\nCondições da publicação (código 5 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
@@ -85,6 +77,14 @@
     {
       "code": "BASEFORTE",
       "terms": "12% OFF em Construção. Mínimo e teto não informados.\n\nCondições da publicação (código 6 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T14:05:25.000Z",
+      "freshUntil": "2026-12-08T20:05:25.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "VIDASAUDAVEL",
+      "terms": "10% OFF em Saúde. Mínimo e teto não informados.\n\nCondições da publicação (código 7 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
       "observedAt": "2026-12-08T14:05:25.000Z",
       "freshUntil": "2026-12-08T20:05:25.000Z",
