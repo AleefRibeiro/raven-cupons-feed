@@ -3,11 +3,29 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-08",
-  "checkedAt": "2026-12-08T16:56:35.000Z",
-  "generatedAt": "2026-12-08T16:56:42.660Z",
-  "freshUntil": "2026-12-08T22:56:35.000Z",
+  "checkedAt": "2026-12-08T18:15:28.000Z",
+  "generatedAt": "2026-12-08T18:16:17.326Z",
+  "freshUntil": "2026-12-09T00:15:28.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "MELIUM",
+      "terms": "15% OFF; compra mínima de R$ 159. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T18:15:28.000Z",
+      "freshUntil": "2026-12-09T00:15:28.000Z",
+      "testedInCart": false,
+      "minTotalCents": 15900
+    },
+    {
+      "code": "ETMELI",
+      "terms": "15% OFF; compra mínima de R$ 299. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T18:15:28.000Z",
+      "freshUntil": "2026-12-09T00:15:28.000Z",
+      "testedInCart": false,
+      "minTotalCents": 29900
+    },
     {
       "code": "5YMELI",
       "terms": "R$100 OFF em compras a partir de R$999. Categorias não informadas.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
