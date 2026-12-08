@@ -3,11 +3,20 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-08",
-  "checkedAt": "2026-12-08T14:05:25.000Z",
-  "generatedAt": "2026-12-08T14:05:39.319Z",
-  "freshUntil": "2026-12-08T20:05:25.000Z",
+  "checkedAt": "2026-12-08T15:23:43.000Z",
+  "generatedAt": "2026-12-08T15:23:59.724Z",
+  "freshUntil": "2026-12-08T21:23:43.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "5YMELI",
+      "terms": "R$ 100 OFF; compra mínima de R$ 999. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T15:23:43.000Z",
+      "freshUntil": "2026-12-08T21:23:43.000Z",
+      "testedInCart": false,
+      "minTotalCents": 99900
+    },
     {
       "code": "OFFPRATECHCASA",
       "terms": "10% OFF em Tecnologia e Eletrodomésticos; teto R$150. Mínimo não informado.\n\nCondições da publicação (código 1 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
