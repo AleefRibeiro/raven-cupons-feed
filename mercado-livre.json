@@ -3,25 +3,25 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-09",
-  "checkedAt": "2026-12-09T20:03:43.000Z",
-  "generatedAt": "2026-12-09T20:03:47.665Z",
-  "freshUntil": "2026-12-10T02:03:43.000Z",
+  "checkedAt": "2026-12-09T20:03:51.000Z",
+  "generatedAt": "2026-12-09T20:03:58.491Z",
+  "freshUntil": "2026-12-10T02:03:51.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "MELIYR",
       "terms": "15% OFF em Moda; teto R$20. Mínimo não informado.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-09T20:03:43.000Z",
-      "freshUntil": "2026-12-10T02:03:43.000Z",
+      "observedAt": "2026-12-09T20:03:51.000Z",
+      "freshUntil": "2026-12-10T02:03:51.000Z",
       "testedInCart": false
     },
     {
       "code": "TOYSPLUS10",
       "terms": "10% OFF em Brinquedos; teto R$100. Mínimo não informado.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-09T20:03:43.000Z",
-      "freshUntil": "2026-12-10T02:03:43.000Z",
+      "observedAt": "2026-12-09T20:03:51.000Z",
+      "freshUntil": "2026-12-10T02:03:51.000Z",
       "testedInCart": false
     },
     {
