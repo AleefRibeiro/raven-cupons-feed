@@ -3,11 +3,20 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-09",
-  "checkedAt": "2026-12-09T14:09:40.000Z",
-  "generatedAt": "2026-12-09T14:09:42.501Z",
-  "freshUntil": "2026-12-09T20:09:40.000Z",
+  "checkedAt": "2026-12-09T15:06:54.000Z",
+  "generatedAt": "2026-12-09T15:08:02.454Z",
+  "freshUntil": "2026-12-09T21:06:54.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "MELIM1",
+      "terms": "20% OFF; compra mínima de R$ 119. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T15:06:54.000Z",
+      "freshUntil": "2026-12-09T21:06:54.000Z",
+      "testedInCart": false,
+      "minTotalCents": 11900
+    },
     {
       "code": "M9MELI",
       "terms": "R$120 OFF em compras a partir de R$999. Categorias não informadas.\n\nCondições da publicação (código 1 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
