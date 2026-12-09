@@ -3,9 +3,77 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-09",
-  "checkedAt": null,
-  "generatedAt": "2026-12-09T03:00:11.907Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-09T12:09:26.000Z",
+  "generatedAt": "2026-12-09T12:09:31.222Z",
+  "freshUntil": "2026-12-09T18:09:26.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "M9MELI",
+      "terms": "R$ 120 OFF; compra mínima de R$ 999. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T12:09:26.000Z",
+      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "testedInCart": false,
+      "minTotalCents": 99900
+    },
+    {
+      "code": "MELIVC",
+      "terms": "R$ 50 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T12:09:26.000Z",
+      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "testedInCart": false,
+      "minTotalCents": 39900
+    },
+    {
+      "code": "MELI03",
+      "terms": "R$ 20 OFF; compra mínima de R$ 119. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T12:09:26.000Z",
+      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "testedInCart": false,
+      "minTotalCents": 11900
+    },
+    {
+      "code": "AQUITEMPROMO",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T12:09:26.000Z",
+      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "AQUINOMELI",
+      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T12:09:26.000Z",
+      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "VIDASAUDAVEL",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T12:09:26.000Z",
+      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "PELEILUMINADA",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T12:09:26.000Z",
+      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "CANTONOVO",
+      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T12:09:26.000Z",
+      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "testedInCart": false
+    }
+  ]
 }
