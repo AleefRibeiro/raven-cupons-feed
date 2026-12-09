@@ -4,34 +4,10 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-08",
   "checkedAt": "2026-12-08T19:58:22.000Z",
-  "generatedAt": "2026-12-08T19:58:29.423Z",
+  "generatedAt": "2026-12-09T00:15:42.342Z",
   "freshUntil": "2026-12-09T01:58:22.000Z",
   "status": "fresh",
   "coupons": [
-    {
-      "code": "MELIUM",
-      "terms": "15% OFF em compras a partir de R$159; teto R$30. Somente lista de itens selecionados.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-08T19:58:22.000Z",
-      "freshUntil": "2026-12-09T01:58:22.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "ETMELI",
-      "terms": "15% OFF em compras a partir de R$299; teto R$80. Somente lista de itens selecionados.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-08T19:58:22.000Z",
-      "freshUntil": "2026-12-09T01:58:22.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "5YMELI",
-      "terms": "R$100 OFF em compras a partir de R$999. Categorias não informadas.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-08T16:56:35.000Z",
-      "freshUntil": "2026-12-08T22:56:35.000Z",
-      "testedInCart": false
-    },
     {
       "code": "OFFPRATECHCASA",
       "terms": "10% OFF em Tecnologia e Eletrodomésticos; teto R$150. Mínimo não informado.\n\nCondições da publicação (código 1 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
@@ -142,6 +118,30 @@
       "expiresAt": null,
       "observedAt": "2026-12-08T14:05:25.000Z",
       "freshUntil": "2026-12-08T20:05:25.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "5YMELI",
+      "terms": "R$100 OFF em compras a partir de R$999. Categorias não informadas.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T16:56:35.000Z",
+      "freshUntil": "2026-12-08T22:56:35.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIUM",
+      "terms": "15% OFF em compras a partir de R$159; teto R$30. Somente lista de itens selecionados.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T19:58:22.000Z",
+      "freshUntil": "2026-12-09T01:58:22.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "ETMELI",
+      "terms": "15% OFF em compras a partir de R$299; teto R$80. Somente lista de itens selecionados.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-08T19:58:22.000Z",
+      "freshUntil": "2026-12-09T01:58:22.000Z",
       "testedInCart": false
     }
   ]
