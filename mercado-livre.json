@@ -3,11 +3,27 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-09",
-  "checkedAt": "2026-12-09T17:00:24.000Z",
-  "generatedAt": "2026-12-09T18:11:18.677Z",
-  "freshUntil": "2026-12-09T23:00:24.000Z",
+  "checkedAt": "2026-12-09T19:13:04.000Z",
+  "generatedAt": "2026-12-09T19:14:10.446Z",
+  "freshUntil": "2026-12-10T01:13:04.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "MELIYR",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T19:13:04.000Z",
+      "freshUntil": "2026-12-10T01:13:04.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "TOYSPLUS10",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T19:13:04.000Z",
+      "freshUntil": "2026-12-10T01:13:04.000Z",
+      "testedInCart": false
+    },
     {
       "code": "MELIM1",
       "terms": "20% OFF em Entregas Full a partir de R$119; teto R$40. Somente lista de itens selecionados.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
