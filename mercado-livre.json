@@ -3,17 +3,17 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-09",
-  "checkedAt": "2026-12-09T17:00:13.000Z",
-  "generatedAt": "2026-12-09T17:00:20.782Z",
-  "freshUntil": "2026-12-09T23:00:13.000Z",
+  "checkedAt": "2026-12-09T17:00:24.000Z",
+  "generatedAt": "2026-12-09T17:00:37.237Z",
+  "freshUntil": "2026-12-09T23:00:24.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "MELIM1",
       "terms": "20% OFF em Entregas Full a partir de R$119; teto R$40. Somente lista de itens selecionados.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-09T17:00:13.000Z",
-      "freshUntil": "2026-12-09T23:00:13.000Z",
+      "observedAt": "2026-12-09T17:00:24.000Z",
+      "freshUntil": "2026-12-09T23:00:24.000Z",
       "testedInCart": false
     },
     {
