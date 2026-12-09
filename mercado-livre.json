@@ -3,76 +3,121 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-09",
-  "checkedAt": "2026-12-09T12:09:26.000Z",
-  "generatedAt": "2026-12-09T12:09:31.222Z",
-  "freshUntil": "2026-12-09T18:09:26.000Z",
+  "checkedAt": "2026-12-09T14:09:40.000Z",
+  "generatedAt": "2026-12-09T14:09:42.501Z",
+  "freshUntil": "2026-12-09T20:09:40.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "M9MELI",
-      "terms": "R$ 120 OFF; compra mínima de R$ 999. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$120 OFF em compras a partir de R$999. Categorias não informadas.\n\nCondições da publicação (código 1 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-09T12:09:26.000Z",
-      "freshUntil": "2026-12-09T18:09:26.000Z",
-      "testedInCart": false,
-      "minTotalCents": 99900
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
+      "testedInCart": false
     },
     {
       "code": "MELIVC",
-      "terms": "R$ 50 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$50 OFF em compras a partir de R$399. Categorias não informadas.\n\nCondições da publicação (código 2 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-09T12:09:26.000Z",
-      "freshUntil": "2026-12-09T18:09:26.000Z",
-      "testedInCart": false,
-      "minTotalCents": 39900
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
+      "testedInCart": false
     },
     {
       "code": "MELI03",
-      "terms": "R$ 20 OFF; compra mínima de R$ 119. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$20 OFF em compras a partir de R$119. Categorias não informadas.\n\nCondições da publicação (código 3 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-09T12:09:26.000Z",
-      "freshUntil": "2026-12-09T18:09:26.000Z",
-      "testedInCart": false,
-      "minTotalCents": 11900
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
+      "testedInCart": false
     },
     {
       "code": "AQUITEMPROMO",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Tecnologia e Eletrodomésticos; teto R$150. Mínimo não informado.\n\nCondições da publicação (código 4 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-09T12:09:26.000Z",
-      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
       "testedInCart": false
     },
     {
       "code": "AQUINOMELI",
-      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "8% OFF em Tecnologia; teto R$100. Mínimo não informado.\n\nCondições da publicação (código 5 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-09T12:09:26.000Z",
-      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
       "testedInCart": false
     },
     {
       "code": "VIDASAUDAVEL",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Saúde. Mínimo e teto não informados.\n\nCondições da publicação (código 8 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-09T12:09:26.000Z",
-      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
       "testedInCart": false
     },
     {
       "code": "PELEILUMINADA",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Beleza. Mínimo e teto não informados.\n\nCondições da publicação (código 9 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-09T12:09:26.000Z",
-      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
       "testedInCart": false
     },
     {
       "code": "CANTONOVO",
-      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "8% OFF em Casa. Mínimo e teto não informados.\n\nCondições da publicação (código 10 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-09T12:09:26.000Z",
-      "freshUntil": "2026-12-09T18:09:26.000Z",
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "HORADABRINCADEIRA",
+      "terms": "12% OFF em Brinquedos. Mínimo e teto não informados.\n\nCondições da publicação (código 6 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "BASEFORTE",
+      "terms": "12% OFF em Construção. Mínimo e teto não informados.\n\nCondições da publicação (código 7 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIVALEMAIS",
+      "terms": "35% OFF, sem valor mínimo; teto R$500. Somente vendedores/itens da lista seleção 1.\n\nCondições da publicação (código 11 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "ECONOMIANOML",
+      "terms": "30% OFF, sem valor mínimo; teto R$500. Somente vendedores/itens da lista seleção 2.\n\nCondições da publicação (código 12 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "CUPOMDEOURO",
+      "terms": "30% OFF, sem valor mínimo; teto R$500. Somente vendedores/itens da lista seleção 3.\n\nCondições da publicação (código 13 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "CUPOMCOMDESCONTO",
+      "terms": "30% OFF, sem valor mínimo; teto R$500. Somente vendedores/itens da lista seleção 4.\n\nCondições da publicação (código 14 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-09T14:09:40.000Z",
+      "freshUntil": "2026-12-09T20:09:40.000Z",
       "testedInCart": false
     }
   ]
