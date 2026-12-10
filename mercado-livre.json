@@ -3,9 +3,61 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-10",
-  "checkedAt": null,
-  "generatedAt": "2026-12-10T03:00:57.878Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-10T12:11:02.000Z",
+  "generatedAt": "2026-12-10T12:12:59.035Z",
+  "freshUntil": "2026-12-10T18:11:02.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "MELIXD",
+      "terms": "R$ 110 OFF; compra mínima de R$ 999. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T12:11:02.000Z",
+      "freshUntil": "2026-12-10T18:11:02.000Z",
+      "testedInCart": false,
+      "minTotalCents": 99900
+    },
+    {
+      "code": "MELI4A",
+      "terms": "R$ 50 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T12:11:02.000Z",
+      "freshUntil": "2026-12-10T18:11:02.000Z",
+      "testedInCart": false,
+      "minTotalCents": 39900
+    },
+    {
+      "code": "MELI2Z",
+      "terms": "R$ 20 OFF; compra mínima de R$ 119. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T12:11:02.000Z",
+      "freshUntil": "2026-12-10T18:11:02.000Z",
+      "testedInCart": false,
+      "minTotalCents": 11900
+    },
+    {
+      "code": "OFFHOJE",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T12:11:02.000Z",
+      "freshUntil": "2026-12-10T18:11:02.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "HORADAPROMO",
+      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T12:11:02.000Z",
+      "freshUntil": "2026-12-10T18:11:02.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "PELEILUMINADA",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T12:11:02.000Z",
+      "freshUntil": "2026-12-10T18:11:02.000Z",
+      "testedInCart": false
+    }
+  ]
 }
