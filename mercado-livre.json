@@ -4,7 +4,7 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-10",
   "checkedAt": "2026-12-10T17:06:02.000Z",
-  "generatedAt": "2026-12-10T17:06:07.050Z",
+  "generatedAt": "2026-12-10T18:11:41.599Z",
   "freshUntil": "2026-12-10T23:06:02.000Z",
   "status": "fresh",
   "coupons": [
@@ -41,30 +41,6 @@
       "testedInCart": false
     },
     {
-      "code": "OFFHOJE",
-      "terms": "10% OFF em Tecnologia e Eletrodomésticos, acima de R$199; teto R$150.\n\nCondições da publicação (código 9 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-10T13:58:03.000Z",
-      "freshUntil": "2026-12-10T19:58:03.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "HORADAPROMO",
-      "terms": "8% OFF em Tecnologia, acima de R$199; teto R$100.\n\nCondições da publicação (código 10 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-10T13:58:03.000Z",
-      "freshUntil": "2026-12-10T19:58:03.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "PELEILUMINADA",
-      "terms": "10% OFF em Beleza. Mínimo e teto não informados.\n\nCondições da publicação (código 8 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-10T13:58:03.000Z",
-      "freshUntil": "2026-12-10T19:58:03.000Z",
-      "testedInCart": false
-    },
-    {
       "code": "HORADABRINCADEIRA",
       "terms": "12% OFF em Brinquedos. Mínimo e teto não informados.\n\nCondições da publicação (código 4 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
@@ -91,6 +67,30 @@
     {
       "code": "TOYSPLUS10",
       "terms": "10% OFF em Brinquedos. Mínimo e teto não informados.\n\nCondições da publicação (código 7 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T13:58:03.000Z",
+      "freshUntil": "2026-12-10T19:58:03.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "PELEILUMINADA",
+      "terms": "10% OFF em Beleza. Mínimo e teto não informados.\n\nCondições da publicação (código 8 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T13:58:03.000Z",
+      "freshUntil": "2026-12-10T19:58:03.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "OFFHOJE",
+      "terms": "10% OFF em Tecnologia e Eletrodomésticos, acima de R$199; teto R$150.\n\nCondições da publicação (código 9 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T13:58:03.000Z",
+      "freshUntil": "2026-12-10T19:58:03.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "HORADAPROMO",
+      "terms": "8% OFF em Tecnologia, acima de R$199; teto R$100.\n\nCondições da publicação (código 10 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
       "observedAt": "2026-12-10T13:58:03.000Z",
       "freshUntil": "2026-12-10T19:58:03.000Z",
