@@ -3,19 +3,18 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-10",
-  "checkedAt": "2026-12-10T15:07:52.000Z",
-  "generatedAt": "2026-12-10T15:09:19.250Z",
-  "freshUntil": "2026-12-10T21:07:52.000Z",
+  "checkedAt": "2026-12-10T17:06:02.000Z",
+  "generatedAt": "2026-12-10T17:06:07.050Z",
+  "freshUntil": "2026-12-10T23:06:02.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "2OMELI",
-      "terms": "20% OFF; compra mínima de R$ 129. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "20% OFF em Lojas Oficiais a partir de R$129; teto R$50.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-10T15:07:52.000Z",
-      "freshUntil": "2026-12-10T21:07:52.000Z",
-      "testedInCart": false,
-      "minTotalCents": 12900
+      "observedAt": "2026-12-10T17:06:02.000Z",
+      "freshUntil": "2026-12-10T23:06:02.000Z",
+      "testedInCart": false
     },
     {
       "code": "MELIXD",
