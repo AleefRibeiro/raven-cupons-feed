@@ -3,11 +3,29 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-11",
-  "checkedAt": "2026-12-11T16:59:28.000Z",
-  "generatedAt": "2026-12-11T19:07:38.536Z",
-  "freshUntil": "2026-12-11T22:59:28.000Z",
+  "checkedAt": "2026-12-11T20:07:46.000Z",
+  "generatedAt": "2026-12-11T20:09:35.853Z",
+  "freshUntil": "2026-12-12T02:07:46.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "FXMELIMAIS",
+      "terms": "20% OFF; compra mínima de R$ 249. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T20:07:46.000Z",
+      "freshUntil": "2026-12-12T02:07:46.000Z",
+      "testedInCart": false,
+      "minTotalCents": 24900
+    },
+    {
+      "code": "MELHORESPRECOS",
+      "terms": "R$ 300 OFF; compra mínima de R$ 2.699. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T20:07:46.000Z",
+      "freshUntil": "2026-12-12T02:07:46.000Z",
+      "testedInCart": false,
+      "minTotalCents": 269900
+    },
     {
       "code": "GAMESELLER11",
       "terms": "20% OFF em múltiplas categorias; teto R$150. Mínimo e categorias específicas não informados.\n\nCondições da publicação (código 1 de 5): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
