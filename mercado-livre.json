@@ -4,34 +4,10 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-10",
   "checkedAt": "2026-12-10T20:04:30.000Z",
-  "generatedAt": "2026-12-10T20:04:39.317Z",
+  "generatedAt": "2026-12-11T00:13:35.389Z",
   "freshUntil": "2026-12-11T02:04:30.000Z",
   "status": "fresh",
   "coupons": [
-    {
-      "code": "TDMELI",
-      "terms": "15% OFF em compras a partir de R$99; teto R$40.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-10T20:04:30.000Z",
-      "freshUntil": "2026-12-11T02:04:30.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "LYMELI",
-      "terms": "15% OFF em compras a partir de R$999; teto R$160.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-10T20:04:30.000Z",
-      "freshUntil": "2026-12-11T02:04:30.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "2OMELI",
-      "terms": "20% OFF em Lojas Oficiais a partir de R$129; teto R$50.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-10T17:06:02.000Z",
-      "freshUntil": "2026-12-10T23:06:02.000Z",
-      "testedInCart": false
-    },
     {
       "code": "MELIXD",
       "terms": "R$110 OFF em compras a partir de R$999. Categorias não informadas.\n\nCondições da publicação (código 1 de 14): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
@@ -142,6 +118,30 @@
       "expiresAt": null,
       "observedAt": "2026-12-10T13:58:03.000Z",
       "freshUntil": "2026-12-10T19:58:03.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "2OMELI",
+      "terms": "20% OFF em Lojas Oficiais a partir de R$129; teto R$50.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T17:06:02.000Z",
+      "freshUntil": "2026-12-10T23:06:02.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "TDMELI",
+      "terms": "15% OFF em compras a partir de R$99; teto R$40.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T20:04:30.000Z",
+      "freshUntil": "2026-12-11T02:04:30.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "LYMELI",
+      "terms": "15% OFF em compras a partir de R$999; teto R$160.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, pagamento, frete e limite de usos não informados; demais restrições podem se aplicar.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-10T20:04:30.000Z",
+      "freshUntil": "2026-12-11T02:04:30.000Z",
       "testedInCart": false
     }
   ]
