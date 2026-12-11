@@ -3,11 +3,29 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-11",
-  "checkedAt": "2026-12-11T13:57:37.000Z",
-  "generatedAt": "2026-12-11T13:57:45.269Z",
-  "freshUntil": "2026-12-11T19:57:37.000Z",
+  "checkedAt": "2026-12-11T15:15:45.000Z",
+  "generatedAt": "2026-12-11T15:15:46.049Z",
+  "freshUntil": "2026-12-11T21:15:45.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "03MELI",
+      "terms": "20% OFF; compra mínima de R$ 139. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T15:15:45.000Z",
+      "freshUntil": "2026-12-11T21:15:45.000Z",
+      "testedInCart": false,
+      "minTotalCents": 13900
+    },
+    {
+      "code": "7KMELIMAIS",
+      "terms": "R$ 150 OFF; compra mínima de R$ 699. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T15:15:45.000Z",
+      "freshUntil": "2026-12-11T21:15:45.000Z",
+      "testedInCart": false,
+      "minTotalCents": 69900
+    },
     {
       "code": "MELIMAIS",
       "terms": "R$100 OFF em compras a partir de R$799; exclusivo Meli+.\n\nCondições da publicação (código 1 de 8): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; mínimos, tetos e categorias não indicados acima também não foram informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
