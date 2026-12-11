@@ -3,71 +3,74 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-11",
-  "checkedAt": "2026-12-11T13:06:19.000Z",
-  "generatedAt": "2026-12-11T13:07:53.519Z",
-  "freshUntil": "2026-12-11T19:06:19.000Z",
+  "checkedAt": "2026-12-11T13:57:30.000Z",
+  "generatedAt": "2026-12-11T13:57:34.418Z",
+  "freshUntil": "2026-12-11T19:57:30.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "MELIMAIS",
-      "terms": "R$ 100 OFF; compra mínima de R$ 799. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$100 OFF em compras a partir de R$799; exclusivo Meli+.\n\nCondições da publicação (código 1 de 8): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; mínimos, tetos e categorias não indicados acima também não foram informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-11T13:06:19.000Z",
-      "freshUntil": "2026-12-11T19:06:19.000Z",
-      "testedInCart": false,
-      "minTotalCents": 79900
+      "observedAt": "2026-12-11T13:57:30.000Z",
+      "freshUntil": "2026-12-11T19:57:30.000Z",
+      "testedInCart": false
     },
     {
       "code": "X0MELI",
-      "terms": "R$ 20 OFF; compra mínima de R$ 199. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$20 OFF em compras a partir de R$199.\n\nCondições da publicação (código 4 de 8): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; mínimos, tetos e categorias não indicados acima também não foram informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-11T13:06:19.000Z",
-      "freshUntil": "2026-12-11T19:06:19.000Z",
-      "testedInCart": false,
-      "minTotalCents": 19900
+      "observedAt": "2026-12-11T13:57:30.000Z",
+      "freshUntil": "2026-12-11T19:57:30.000Z",
+      "testedInCart": false
     },
     {
       "code": "TECHMELIHJ",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Tecnologia a partir de R$199; teto R$200.\n\nCondições da publicação (código 6 de 8): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; mínimos, tetos e categorias não indicados acima também não foram informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-11T13:06:19.000Z",
-      "freshUntil": "2026-12-11T19:06:19.000Z",
+      "observedAt": "2026-12-11T13:57:30.000Z",
+      "freshUntil": "2026-12-11T19:57:30.000Z",
       "testedInCart": false
     },
     {
       "code": "APROVEITAHJ",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Tecnologia a partir de R$199; teto R$100.\n\nCondições da publicação (código 7 de 8): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; mínimos, tetos e categorias não indicados acima também não foram informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-11T13:06:19.000Z",
-      "freshUntil": "2026-12-11T19:06:19.000Z",
+      "observedAt": "2026-12-11T13:57:30.000Z",
+      "freshUntil": "2026-12-11T19:57:30.000Z",
       "testedInCart": false
     },
     {
       "code": "F8MELI",
-      "terms": "R$ 180 OFF; compra mínima de R$ 1.199. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$180 OFF em compras a partir de R$1.199.\n\nCondições da publicação (código 2 de 8): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; mínimos, tetos e categorias não indicados acima também não foram informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-11T12:08:40.000Z",
-      "freshUntil": "2026-12-11T18:08:40.000Z",
-      "testedInCart": false,
-      "minTotalCents": 119900
+      "observedAt": "2026-12-11T13:57:30.000Z",
+      "freshUntil": "2026-12-11T19:57:30.000Z",
+      "testedInCart": false
     },
     {
       "code": "FRMELI",
-      "terms": "R$ 60 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$60 OFF em compras a partir de R$399.\n\nCondições da publicação (código 3 de 8): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; mínimos, tetos e categorias não indicados acima também não foram informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-11T12:08:40.000Z",
-      "freshUntil": "2026-12-11T18:08:40.000Z",
-      "testedInCart": false,
-      "minTotalCents": 39900
+      "observedAt": "2026-12-11T13:57:30.000Z",
+      "freshUntil": "2026-12-11T19:57:30.000Z",
+      "testedInCart": false
     },
     {
       "code": "MELILCMAIS",
-      "terms": "15% OFF; compra mínima de R$ 199. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em compras a partir de R$199; teto R$60; exclusivo Meli+.\n\nCondições da publicação (código 5 de 8): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; mínimos, tetos e categorias não indicados acima também não foram informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-11T11:23:09.000Z",
-      "freshUntil": "2026-12-11T17:23:09.000Z",
-      "testedInCart": false,
-      "minTotalCents": 19900
+      "observedAt": "2026-12-11T13:57:30.000Z",
+      "freshUntil": "2026-12-11T19:57:30.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIKB",
+      "terms": "25% OFF; mínimo, teto e categorias não informados.\n\nCondições da publicação (código 8 de 8): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; mínimos, tetos e categorias não indicados acima também não foram informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T13:57:30.000Z",
+      "freshUntil": "2026-12-11T19:57:30.000Z",
+      "testedInCart": false
     }
   ]
 }
