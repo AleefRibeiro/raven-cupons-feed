@@ -3,11 +3,45 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-11",
-  "checkedAt": "2026-12-11T12:08:40.000Z",
-  "generatedAt": "2026-12-11T12:09:04.218Z",
-  "freshUntil": "2026-12-11T18:08:40.000Z",
+  "checkedAt": "2026-12-11T13:06:19.000Z",
+  "generatedAt": "2026-12-11T13:07:53.519Z",
+  "freshUntil": "2026-12-11T19:06:19.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "MELIMAIS",
+      "terms": "R$ 100 OFF; compra mínima de R$ 799. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T13:06:19.000Z",
+      "freshUntil": "2026-12-11T19:06:19.000Z",
+      "testedInCart": false,
+      "minTotalCents": 79900
+    },
+    {
+      "code": "X0MELI",
+      "terms": "R$ 20 OFF; compra mínima de R$ 199. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T13:06:19.000Z",
+      "freshUntil": "2026-12-11T19:06:19.000Z",
+      "testedInCart": false,
+      "minTotalCents": 19900
+    },
+    {
+      "code": "TECHMELIHJ",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T13:06:19.000Z",
+      "freshUntil": "2026-12-11T19:06:19.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "APROVEITAHJ",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T13:06:19.000Z",
+      "freshUntil": "2026-12-11T19:06:19.000Z",
+      "testedInCart": false
+    },
     {
       "code": "F8MELI",
       "terms": "R$ 180 OFF; compra mínima de R$ 1.199. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
@@ -27,15 +61,6 @@
       "minTotalCents": 39900
     },
     {
-      "code": "X0MELI",
-      "terms": "R$ 20 OFF; compra mínima de R$ 199. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-11T12:08:40.000Z",
-      "freshUntil": "2026-12-11T18:08:40.000Z",
-      "testedInCart": false,
-      "minTotalCents": 19900
-    },
-    {
       "code": "MELILCMAIS",
       "terms": "15% OFF; compra mínima de R$ 199. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
       "expiresAt": null,
@@ -43,22 +68,6 @@
       "freshUntil": "2026-12-11T17:23:09.000Z",
       "testedInCart": false,
       "minTotalCents": 19900
-    },
-    {
-      "code": "TECHMELIHJ",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-11T11:23:09.000Z",
-      "freshUntil": "2026-12-11T17:23:09.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "APROVEITAHJ",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-11T11:23:09.000Z",
-      "freshUntil": "2026-12-11T17:23:09.000Z",
-      "testedInCart": false
     }
   ]
 }
