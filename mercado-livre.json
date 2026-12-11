@@ -3,28 +3,26 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-11",
-  "checkedAt": "2026-12-11T20:07:46.000Z",
-  "generatedAt": "2026-12-11T22:29:35.890Z",
-  "freshUntil": "2026-12-12T02:07:46.000Z",
+  "checkedAt": "2026-12-11T22:57:33.000Z",
+  "generatedAt": "2026-12-11T22:57:35.000Z",
+  "freshUntil": "2026-12-12T02:59:59.999Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "FXMELIMAIS",
-      "terms": "20% OFF; compra mínima de R$ 249. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "20% OFF em compras a partir de R$249; teto R$80; exclusivo Meli+.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-11T20:07:46.000Z",
-      "freshUntil": "2026-12-12T02:07:46.000Z",
-      "testedInCart": false,
-      "minTotalCents": 24900
+      "observedAt": "2026-12-11T22:57:33.000Z",
+      "freshUntil": "2026-12-12T02:59:59.999Z",
+      "testedInCart": false
     },
     {
       "code": "MELHORESPRECOS",
-      "terms": "R$ 300 OFF; compra mínima de R$ 2.699. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$300 OFF em Tecnologia e Eletrodomésticos em compras a partir de R$2.699.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-11T20:07:46.000Z",
-      "freshUntil": "2026-12-12T02:07:46.000Z",
-      "testedInCart": false,
-      "minTotalCents": 269900
+      "observedAt": "2026-12-11T22:57:33.000Z",
+      "freshUntil": "2026-12-12T02:59:59.999Z",
+      "testedInCart": false
     },
     {
       "code": "GAMESELLER11",
