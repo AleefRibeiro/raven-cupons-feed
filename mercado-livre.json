@@ -4,66 +4,10 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-11",
   "checkedAt": "2026-12-11T22:57:33.000Z",
-  "generatedAt": "2026-12-11T22:57:35.000Z",
+  "generatedAt": "2026-12-12T02:08:01.294Z",
   "freshUntil": "2026-12-12T02:59:59.999Z",
   "status": "fresh",
   "coupons": [
-    {
-      "code": "FXMELIMAIS",
-      "terms": "20% OFF em compras a partir de R$249; teto R$80; exclusivo Meli+.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-11T22:57:33.000Z",
-      "freshUntil": "2026-12-12T02:59:59.999Z",
-      "testedInCart": false
-    },
-    {
-      "code": "MELHORESPRECOS",
-      "terms": "R$300 OFF em Tecnologia e Eletrodomésticos em compras a partir de R$2.699.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-11T22:57:33.000Z",
-      "freshUntil": "2026-12-12T02:59:59.999Z",
-      "testedInCart": false
-    },
-    {
-      "code": "GAMESELLER11",
-      "terms": "20% OFF em múltiplas categorias; teto R$150. Mínimo e categorias específicas não informados.\n\nCondições da publicação (código 1 de 5): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-11T16:59:28.000Z",
-      "freshUntil": "2026-12-11T22:59:28.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "7KMELIMAIS",
-      "terms": "R$150 OFF em compras a partir de R$699; exclusivo Meli+.\n\nCondições da publicação (código 2 de 5): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-11T16:59:28.000Z",
-      "freshUntil": "2026-12-11T22:59:28.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "03MELI",
-      "terms": "20% OFF em compras a partir de R$139; teto R$30.\n\nCondições da publicação (código 3 de 5): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-11T16:59:28.000Z",
-      "freshUntil": "2026-12-11T22:59:28.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "VIDASAUDAVEL",
-      "terms": "10% OFF em Saúde; mínimo e teto não informados.\n\nCondições da publicação (código 4 de 5): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-11T16:59:28.000Z",
-      "freshUntil": "2026-12-11T22:59:28.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "TOYSPLUS10",
-      "terms": "10% OFF em Brinquedos; mínimo e teto não informados.\n\nCondições da publicação (código 5 de 5): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-11T16:59:28.000Z",
-      "freshUntil": "2026-12-11T22:59:28.000Z",
-      "testedInCart": false
-    },
     {
       "code": "MELIMAIS",
       "terms": "R$100 OFF em compras a partir de R$799; exclusivo Meli+.\n\nCondições da publicação (código 1 de 8): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; mínimos, tetos e categorias não indicados acima também não foram informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
@@ -126,6 +70,62 @@
       "expiresAt": null,
       "observedAt": "2026-12-11T13:57:37.000Z",
       "freshUntil": "2026-12-11T19:57:37.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "GAMESELLER11",
+      "terms": "20% OFF em múltiplas categorias; teto R$150. Mínimo e categorias específicas não informados.\n\nCondições da publicação (código 1 de 5): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T16:59:28.000Z",
+      "freshUntil": "2026-12-11T22:59:28.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "7KMELIMAIS",
+      "terms": "R$150 OFF em compras a partir de R$699; exclusivo Meli+.\n\nCondições da publicação (código 2 de 5): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T16:59:28.000Z",
+      "freshUntil": "2026-12-11T22:59:28.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "03MELI",
+      "terms": "20% OFF em compras a partir de R$139; teto R$30.\n\nCondições da publicação (código 3 de 5): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T16:59:28.000Z",
+      "freshUntil": "2026-12-11T22:59:28.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "VIDASAUDAVEL",
+      "terms": "10% OFF em Saúde; mínimo e teto não informados.\n\nCondições da publicação (código 4 de 5): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T16:59:28.000Z",
+      "freshUntil": "2026-12-11T22:59:28.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "TOYSPLUS10",
+      "terms": "10% OFF em Brinquedos; mínimo e teto não informados.\n\nCondições da publicação (código 5 de 5): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T16:59:28.000Z",
+      "freshUntil": "2026-12-11T22:59:28.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "FXMELIMAIS",
+      "terms": "20% OFF em compras a partir de R$249; teto R$80; exclusivo Meli+.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T22:57:33.000Z",
+      "freshUntil": "2026-12-12T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELHORESPRECOS",
+      "terms": "R$300 OFF em Tecnologia e Eletrodomésticos em compras a partir de R$2.699.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-11T22:57:33.000Z",
+      "freshUntil": "2026-12-12T02:59:59.999Z",
       "testedInCart": false
     }
   ]
