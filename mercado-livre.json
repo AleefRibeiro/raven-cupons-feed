@@ -3,11 +3,20 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-12",
-  "checkedAt": "2026-12-12T14:20:55.000Z",
-  "generatedAt": "2026-12-12T14:22:18.617Z",
-  "freshUntil": "2026-12-12T20:20:55.000Z",
+  "checkedAt": "2026-12-12T15:19:49.000Z",
+  "generatedAt": "2026-12-12T15:20:55.400Z",
+  "freshUntil": "2026-12-12T21:19:49.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "GARANTENOML",
+      "terms": "20% OFF; compra mínima de R$ 129. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T15:19:49.000Z",
+      "freshUntil": "2026-12-12T21:19:49.000Z",
+      "testedInCart": false,
+      "minTotalCents": 12900
+    },
     {
       "code": "OFERTAHOJE",
       "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
