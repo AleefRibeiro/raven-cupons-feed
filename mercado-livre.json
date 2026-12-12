@@ -3,34 +3,33 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-12",
-  "checkedAt": "2026-12-12T15:19:49.000Z",
-  "generatedAt": "2026-12-12T15:20:55.400Z",
-  "freshUntil": "2026-12-12T21:19:49.000Z",
+  "checkedAt": "2026-12-12T17:03:50.000Z",
+  "generatedAt": "2026-12-12T17:03:51.627Z",
+  "freshUntil": "2026-12-12T23:03:50.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "GARANTENOML",
-      "terms": "20% OFF; compra mínima de R$ 129. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "20% OFF em compras a partir de R$129; teto R$60.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-12T15:19:49.000Z",
-      "freshUntil": "2026-12-12T21:19:49.000Z",
-      "testedInCart": false,
-      "minTotalCents": 12900
+      "observedAt": "2026-12-12T17:03:50.000Z",
+      "freshUntil": "2026-12-12T23:03:50.000Z",
+      "testedInCart": false
     },
     {
       "code": "OFERTAHOJE",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Tecnologia; teto R$200. Mínimo não informado.\n\nCondições da publicação (código 2 de 3): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-12T14:20:55.000Z",
-      "freshUntil": "2026-12-12T20:20:55.000Z",
+      "observedAt": "2026-12-12T17:03:50.000Z",
+      "freshUntil": "2026-12-12T23:03:50.000Z",
       "testedInCart": false
     },
     {
       "code": "MODA1212",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em Moda; teto R$15. Mínimo não informado.\n\nCondições da publicação (código 3 de 3): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-12T14:20:55.000Z",
-      "freshUntil": "2026-12-12T20:20:55.000Z",
+      "observedAt": "2026-12-12T17:03:50.000Z",
+      "freshUntil": "2026-12-12T23:03:50.000Z",
       "testedInCart": false
     },
     {
