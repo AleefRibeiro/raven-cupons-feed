@@ -4,7 +4,7 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-12",
   "checkedAt": "2026-12-12T17:31:23.000Z",
-  "generatedAt": "2026-12-12T17:31:53.820Z",
+  "generatedAt": "2026-12-12T18:12:18.147Z",
   "freshUntil": "2026-12-12T23:31:23.000Z",
   "status": "fresh",
   "coupons": [
@@ -115,6 +115,22 @@
       "testedInCart": false
     },
     {
+      "code": "VIDASAUDAVEL",
+      "terms": "10% OFF em Saúde; mínimo e teto não informados.\n\nCondições da publicação (código 5 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:27.000Z",
+      "freshUntil": "2026-12-12T19:58:27.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "TOYSPLUS10",
+      "terms": "10% OFF em Brinquedos; mínimo e teto não informados.\n\nCondições da publicação (código 6 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:27.000Z",
+      "freshUntil": "2026-12-12T19:58:27.000Z",
+      "testedInCart": false
+    },
+    {
       "code": "FERRAMENTAS",
       "terms": "10% OFF em Ferramentas a partir de R$199; teto R$25.\n\nCondições da publicação (código 8 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
@@ -139,37 +155,12 @@
       "testedInCart": false
     },
     {
-      "code": "VIDASAUDAVEL",
-      "terms": "10% OFF em Saúde; mínimo e teto não informados.\n\nCondições da publicação (código 5 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-12T13:58:27.000Z",
-      "freshUntil": "2026-12-12T19:58:27.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "TOYSPLUS10",
-      "terms": "10% OFF em Brinquedos; mínimo e teto não informados.\n\nCondições da publicação (código 6 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-12T13:58:27.000Z",
-      "freshUntil": "2026-12-12T19:58:27.000Z",
-      "testedInCart": false
-    },
-    {
       "code": "4AMELI",
       "terms": "10% OFF; teto R$80. Mínimo e categorias não informados.\n\nCondições da publicação (código 11 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
       "observedAt": "2026-12-12T13:58:27.000Z",
       "freshUntil": "2026-12-12T19:58:27.000Z",
       "testedInCart": false
-    },
-    {
-      "code": "D4MELI",
-      "terms": "R$ 150 OFF; compra mínima de R$ 1.009. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-12T12:10:40.000Z",
-      "freshUntil": "2026-12-12T18:10:40.000Z",
-      "testedInCart": false,
-      "minTotalCents": 100900
     },
     {
       "code": "OQMELI",
