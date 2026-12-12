@@ -3,28 +3,26 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-12",
-  "checkedAt": "2026-12-12T20:18:23.000Z",
-  "generatedAt": "2026-12-12T20:20:10.966Z",
-  "freshUntil": "2026-12-13T02:18:23.000Z",
+  "checkedAt": "2026-12-12T23:05:33.000Z",
+  "generatedAt": "2026-12-12T23:05:37.555Z",
+  "freshUntil": "2026-12-13T02:59:59.999Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "QEMELI1",
-      "terms": "R$ 190 OFF; compra mínima de R$ 899. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$190 OFF em compras a partir de R$899.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-12T20:18:23.000Z",
-      "freshUntil": "2026-12-13T02:18:23.000Z",
-      "testedInCart": false,
-      "minTotalCents": 89900
+      "observedAt": "2026-12-12T23:05:33.000Z",
+      "freshUntil": "2026-12-13T02:59:59.999Z",
+      "testedInCart": false
     },
     {
       "code": "57MELI",
-      "terms": "R$ 250 OFF; compra mínima de R$ 1.599. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$250 OFF em compras a partir de R$1.599.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Categorias, vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-12T20:18:23.000Z",
-      "freshUntil": "2026-12-13T02:18:23.000Z",
-      "testedInCart": false,
-      "minTotalCents": 159900
+      "observedAt": "2026-12-12T23:05:33.000Z",
+      "freshUntil": "2026-12-13T02:59:59.999Z",
+      "testedInCart": false
     },
     {
       "code": "MELHORESOFERTAS",
