@@ -3,11 +3,27 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-12",
-  "checkedAt": "2026-12-12T17:31:23.000Z",
-  "generatedAt": "2026-12-12T18:12:18.147Z",
-  "freshUntil": "2026-12-12T23:31:23.000Z",
+  "checkedAt": "2026-12-12T18:17:34.000Z",
+  "generatedAt": "2026-12-12T18:18:22.899Z",
+  "freshUntil": "2026-12-13T00:17:34.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "MELIHOJE",
+      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T18:17:34.000Z",
+      "freshUntil": "2026-12-13T00:17:34.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "TQMELI1",
+      "terms": "20% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T18:17:34.000Z",
+      "freshUntil": "2026-12-13T00:17:34.000Z",
+      "testedInCart": false
+    },
     {
       "code": "TECHPRACASA",
       "terms": "R$ 300 OFF; compra mínima de R$ 2.799. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
