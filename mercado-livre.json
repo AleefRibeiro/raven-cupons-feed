@@ -3,11 +3,19 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-12",
-  "checkedAt": "2026-12-12T12:10:40.000Z",
-  "generatedAt": "2026-12-12T12:11:05.144Z",
-  "freshUntil": "2026-12-12T18:10:40.000Z",
+  "checkedAt": "2026-12-12T13:07:33.000Z",
+  "generatedAt": "2026-12-12T13:07:38.549Z",
+  "freshUntil": "2026-12-12T19:07:33.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "OFFAQUIHOJE",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:07:33.000Z",
+      "freshUntil": "2026-12-12T19:07:33.000Z",
+      "testedInCart": false
+    },
     {
       "code": "D4MELI",
       "terms": "R$ 150 OFF; compra mínima de R$ 1.009. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
