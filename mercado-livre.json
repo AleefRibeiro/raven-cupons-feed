@@ -3,17 +3,97 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-12",
-  "checkedAt": "2026-12-12T13:07:33.000Z",
-  "generatedAt": "2026-12-12T13:07:38.549Z",
-  "freshUntil": "2026-12-12T19:07:33.000Z",
+  "checkedAt": "2026-12-12T13:58:20.000Z",
+  "generatedAt": "2026-12-12T13:58:23.594Z",
+  "freshUntil": "2026-12-12T19:58:20.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "OFFAQUIHOJE",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF; teto R$200. Mínimo e categorias não informados.\n\nCondições da publicação (código 1 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-12T13:07:33.000Z",
-      "freshUntil": "2026-12-12T19:07:33.000Z",
+      "observedAt": "2026-12-12T13:58:20.000Z",
+      "freshUntil": "2026-12-12T19:58:20.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "CCMELI",
+      "terms": "R$90 OFF em compras a partir de R$599.\n\nCondições da publicação (código 2 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:20.000Z",
+      "freshUntil": "2026-12-12T19:58:20.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "KSMELI",
+      "terms": "R$50 OFF em compras a partir de R$399.\n\nCondições da publicação (código 3 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:20.000Z",
+      "freshUntil": "2026-12-12T19:58:20.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIWD",
+      "terms": "R$20 OFF em compras a partir de R$159.\n\nCondições da publicação (código 4 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:20.000Z",
+      "freshUntil": "2026-12-12T19:58:20.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MODANOMELI",
+      "terms": "10% OFF em Moda a partir de R$149; teto R$30.\n\nCondições da publicação (código 7 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:20.000Z",
+      "freshUntil": "2026-12-12T19:58:20.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "FERRAMENTAS",
+      "terms": "10% OFF em Ferramentas a partir de R$199; teto R$25.\n\nCondições da publicação (código 8 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:20.000Z",
+      "freshUntil": "2026-12-12T19:58:20.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "LARDECORADO",
+      "terms": "8% OFF em Casa e Decoração a partir de R$199; teto R$20.\n\nCondições da publicação (código 9 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:20.000Z",
+      "freshUntil": "2026-12-12T19:58:20.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "PISTAEMDIA",
+      "terms": "8% OFF a partir de R$199; teto R$20. Categorias não informadas.\n\nCondições da publicação (código 10 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:20.000Z",
+      "freshUntil": "2026-12-12T19:58:20.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "VIDASAUDAVEL",
+      "terms": "10% OFF em Saúde; mínimo e teto não informados.\n\nCondições da publicação (código 5 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:20.000Z",
+      "freshUntil": "2026-12-12T19:58:20.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "TOYSPLUS10",
+      "terms": "10% OFF em Brinquedos; mínimo e teto não informados.\n\nCondições da publicação (código 6 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:20.000Z",
+      "freshUntil": "2026-12-12T19:58:20.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "4AMELI",
+      "terms": "10% OFF; teto R$80. Mínimo e categorias não informados.\n\nCondições da publicação (código 11 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T13:58:20.000Z",
+      "freshUntil": "2026-12-12T19:58:20.000Z",
       "testedInCart": false
     },
     {
@@ -24,65 +104,6 @@
       "freshUntil": "2026-12-12T18:10:40.000Z",
       "testedInCart": false,
       "minTotalCents": 100900
-    },
-    {
-      "code": "CCMELI",
-      "terms": "R$ 90 OFF; compra mínima de R$ 599. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-12T12:10:40.000Z",
-      "freshUntil": "2026-12-12T18:10:40.000Z",
-      "testedInCart": false,
-      "minTotalCents": 59900
-    },
-    {
-      "code": "KSMELI",
-      "terms": "R$ 50 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-12T12:10:40.000Z",
-      "freshUntil": "2026-12-12T18:10:40.000Z",
-      "testedInCart": false,
-      "minTotalCents": 39900
-    },
-    {
-      "code": "MELIWD",
-      "terms": "R$ 20 OFF; compra mínima de R$ 159. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-12T12:10:40.000Z",
-      "freshUntil": "2026-12-12T18:10:40.000Z",
-      "testedInCart": false,
-      "minTotalCents": 15900
-    },
-    {
-      "code": "MODANOMELI",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-12T12:10:40.000Z",
-      "freshUntil": "2026-12-12T18:10:40.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "FERRAMENTAS",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-12T12:10:40.000Z",
-      "freshUntil": "2026-12-12T18:10:40.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "LARDECORADO",
-      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-12T12:10:40.000Z",
-      "freshUntil": "2026-12-12T18:10:40.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "PISTAEMDIA",
-      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
-      "expiresAt": null,
-      "observedAt": "2026-12-12T12:10:40.000Z",
-      "freshUntil": "2026-12-12T18:10:40.000Z",
-      "testedInCart": false
     },
     {
       "code": "OQMELI",
