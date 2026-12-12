@@ -3,11 +3,27 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-12",
-  "checkedAt": "2026-12-12T13:58:27.000Z",
-  "generatedAt": "2026-12-12T13:58:34.027Z",
-  "freshUntil": "2026-12-12T19:58:27.000Z",
+  "checkedAt": "2026-12-12T14:20:55.000Z",
+  "generatedAt": "2026-12-12T14:22:18.617Z",
+  "freshUntil": "2026-12-12T20:20:55.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "OFERTAHOJE",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T14:20:55.000Z",
+      "freshUntil": "2026-12-12T20:20:55.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MODA1212",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T14:20:55.000Z",
+      "freshUntil": "2026-12-12T20:20:55.000Z",
+      "testedInCart": false
+    },
     {
       "code": "OFFAQUIHOJE",
       "terms": "10% OFF; teto R$200. Mínimo e categorias não informados.\n\nCondições da publicação (código 1 de 11): Divulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nDivulgados no Gearhead Ofertas\n\nSomente itens e contas elegíveis, sujeitos à aceitação no carrinho e disponibilidade. Vigência, vendedores, app, primeira compra, pagamento, frete e limite de usos não informados; demais condições não indicadas também não foram informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
