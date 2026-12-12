@@ -3,9 +3,18 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-12",
-  "checkedAt": null,
-  "generatedAt": "2026-12-12T03:01:29.044Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-12T03:11:01.000Z",
+  "generatedAt": "2026-12-12T03:11:36.262Z",
+  "freshUntil": "2026-12-12T09:11:01.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "OQMELI",
+      "terms": "25% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-12T03:11:01.000Z",
+      "freshUntil": "2026-12-12T09:11:01.000Z",
+      "testedInCart": false
+    }
+  ]
 }
