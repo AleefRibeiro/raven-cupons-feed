@@ -3,11 +3,27 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-14",
-  "checkedAt": "2026-12-14T14:02:44.000Z",
-  "generatedAt": "2026-12-14T14:02:52.463Z",
-  "freshUntil": "2026-12-14T20:02:44.000Z",
+  "checkedAt": "2026-12-14T18:26:13.000Z",
+  "generatedAt": "2026-12-14T18:27:23.521Z",
+  "freshUntil": "2026-12-15T00:26:13.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "MELICY",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-14T18:26:13.000Z",
+      "freshUntil": "2026-12-15T00:26:13.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIASC12",
+      "terms": "25% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-14T18:26:13.000Z",
+      "freshUntil": "2026-12-15T00:26:13.000Z",
+      "testedInCart": false
+    },
     {
       "code": "MELIRO",
       "terms": "R$40 OFF em compras a partir de R$399. Categorias não informadas.\n\nCondições da publicação (código 1 de 6): Divulgados no Gearhead Ofertas. Divulgados no Gearhead Ofertas.\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
