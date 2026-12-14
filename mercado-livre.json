@@ -3,25 +3,25 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-14",
-  "checkedAt": "2026-12-14T18:26:13.000Z",
-  "generatedAt": "2026-12-14T18:27:23.521Z",
-  "freshUntil": "2026-12-15T00:26:13.000Z",
+  "checkedAt": "2026-12-14T20:05:41.000Z",
+  "generatedAt": "2026-12-14T20:05:48.215Z",
+  "freshUntil": "2026-12-15T02:05:41.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "MELICY",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em itens com Entregas Full. Desconto máximo de R$20; mínimo não informado.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-14T18:26:13.000Z",
-      "freshUntil": "2026-12-15T00:26:13.000Z",
+      "observedAt": "2026-12-14T20:05:41.000Z",
+      "freshUntil": "2026-12-15T02:05:41.000Z",
       "testedInCart": false
     },
     {
       "code": "MELIASC12",
-      "terms": "25% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "25% OFF em itens da Queima de Estoque. Desconto máximo de R$50; mínimo não informado.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-14T18:26:13.000Z",
-      "freshUntil": "2026-12-15T00:26:13.000Z",
+      "observedAt": "2026-12-14T20:05:41.000Z",
+      "freshUntil": "2026-12-15T02:05:41.000Z",
       "testedInCart": false
     },
     {
