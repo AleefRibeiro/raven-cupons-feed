@@ -4,26 +4,10 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-14",
   "checkedAt": "2026-12-14T20:05:45.000Z",
-  "generatedAt": "2026-12-14T20:06:02.461Z",
+  "generatedAt": "2026-12-15T00:27:15.279Z",
   "freshUntil": "2026-12-15T02:05:45.000Z",
   "status": "fresh",
   "coupons": [
-    {
-      "code": "MELICY",
-      "terms": "15% OFF em itens com Entregas Full. Desconto máximo de R$20; mínimo não informado.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-14T20:05:45.000Z",
-      "freshUntil": "2026-12-15T02:05:45.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "MELIASC12",
-      "terms": "25% OFF em itens da Queima de Estoque. Desconto máximo de R$50; mínimo não informado.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-14T20:05:45.000Z",
-      "freshUntil": "2026-12-15T02:05:45.000Z",
-      "testedInCart": false
-    },
     {
       "code": "MELIRO",
       "terms": "R$40 OFF em compras a partir de R$399. Categorias não informadas.\n\nCondições da publicação (código 1 de 6): Divulgados no Gearhead Ofertas. Divulgados no Gearhead Ofertas.\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
@@ -70,6 +54,22 @@
       "expiresAt": null,
       "observedAt": "2026-12-14T14:02:44.000Z",
       "freshUntil": "2026-12-14T20:02:44.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELICY",
+      "terms": "15% OFF em itens com Entregas Full. Desconto máximo de R$20; mínimo não informado.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-14T20:05:45.000Z",
+      "freshUntil": "2026-12-15T02:05:45.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIASC12",
+      "terms": "25% OFF em itens da Queima de Estoque. Desconto máximo de R$50; mínimo não informado.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-14T20:05:45.000Z",
+      "freshUntil": "2026-12-15T02:05:45.000Z",
       "testedInCart": false
     }
   ]
