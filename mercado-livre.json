@@ -3,10 +3,10 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-15",
-  "checkedAt": "2026-12-15T14:00:25.000Z",
-  "generatedAt": "2026-12-15T20:01:27.567Z",
-  "freshUntil": "2026-12-15T20:00:25.000Z",
-  "status": "stale",
+  "checkedAt": "2026-12-15T22:56:26.000Z",
+  "generatedAt": "2026-12-15T22:56:29.426Z",
+  "freshUntil": "2026-12-16T02:59:59.999Z",
+  "status": "fresh",
   "coupons": [
     {
       "code": "MELI8R",
@@ -54,6 +54,38 @@
       "expiresAt": null,
       "observedAt": "2026-12-15T14:00:25.000Z",
       "freshUntil": "2026-12-15T20:00:25.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIRH",
+      "terms": "15% OFF. Mínimo, teto e categorias não informados.\n\nCondições da publicação (código 1 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-15T22:56:26.000Z",
+      "freshUntil": "2026-12-16T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "3WMELI",
+      "terms": "15% OFF. Mínimo, teto e categorias não informados.\n\nCondições da publicação (código 2 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-15T22:56:26.000Z",
+      "freshUntil": "2026-12-16T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "XEMELI",
+      "terms": "15% OFF. Mínimo, teto e categorias não informados.\n\nCondições da publicação (código 3 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-15T22:56:26.000Z",
+      "freshUntil": "2026-12-16T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "Z2MELI",
+      "terms": "25% OFF. Mínimo, teto e categorias não informados.\n\nCondições da publicação (código 4 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-15T22:56:26.000Z",
+      "freshUntil": "2026-12-16T02:59:59.999Z",
       "testedInCart": false
     }
   ]
