@@ -3,33 +3,33 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-16",
-  "checkedAt": "2026-12-16T18:09:24.000Z",
-  "generatedAt": "2026-12-16T19:22:25.028Z",
-  "freshUntil": "2026-12-17T00:09:24.000Z",
+  "checkedAt": "2026-12-16T20:02:36.000Z",
+  "generatedAt": "2026-12-16T20:02:38.664Z",
+  "freshUntil": "2026-12-17T02:02:36.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "MELIVO",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Lojas Oficiais. Desconto máximo de R$40; mínimo não informado.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-16T18:09:24.000Z",
-      "freshUntil": "2026-12-17T00:09:24.000Z",
+      "observedAt": "2026-12-16T20:02:36.000Z",
+      "freshUntil": "2026-12-17T02:02:36.000Z",
       "testedInCart": false
     },
     {
       "code": "BDMEL18",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em Livros e Jogos. Desconto máximo de R$80; mínimo não informado.\n\nCondições da publicação (código 2 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-16T18:09:24.000Z",
-      "freshUntil": "2026-12-17T00:09:24.000Z",
+      "observedAt": "2026-12-16T20:02:36.000Z",
+      "freshUntil": "2026-12-17T02:02:36.000Z",
       "testedInCart": false
     },
     {
       "code": "JMLH18",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em Móveis. Desconto máximo de R$80; mínimo não informado.\n\nCondições da publicação (código 3 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-16T18:09:24.000Z",
-      "freshUntil": "2026-12-17T00:09:24.000Z",
+      "observedAt": "2026-12-16T20:02:36.000Z",
+      "freshUntil": "2026-12-17T02:02:36.000Z",
       "testedInCart": false
     },
     {
