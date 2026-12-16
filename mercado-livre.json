@@ -3,9 +3,34 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-16",
-  "checkedAt": null,
-  "generatedAt": "2026-12-16T03:00:09.952Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-16T13:20:26.000Z",
+  "generatedAt": "2026-12-16T13:21:50.450Z",
+  "freshUntil": "2026-12-16T19:20:26.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "M26ELI",
+      "terms": "R$ 40 OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-16T13:20:26.000Z",
+      "freshUntil": "2026-12-16T19:20:26.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "SHJDMEL17",
+      "terms": "R$ 100 OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-16T13:20:26.000Z",
+      "freshUntil": "2026-12-16T19:20:26.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIMAISTECH",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-16T13:20:26.000Z",
+      "freshUntil": "2026-12-16T19:20:26.000Z",
+      "testedInCart": false
+    }
+  ]
 }
