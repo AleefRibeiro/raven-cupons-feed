@@ -3,41 +3,41 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-16",
-  "checkedAt": "2026-12-16T13:59:54.000Z",
-  "generatedAt": "2026-12-16T13:59:56.765Z",
-  "freshUntil": "2026-12-16T19:59:54.000Z",
+  "checkedAt": "2026-12-16T13:59:58.000Z",
+  "generatedAt": "2026-12-16T14:00:07.033Z",
+  "freshUntil": "2026-12-16T19:59:58.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "M26ELI",
       "terms": "R$40 OFF em compras acima de R$399. Categorias não informadas.\n\nCondições da publicação (código 2 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-16T13:59:54.000Z",
-      "freshUntil": "2026-12-16T19:59:54.000Z",
+      "observedAt": "2026-12-16T13:59:58.000Z",
+      "freshUntil": "2026-12-16T19:59:58.000Z",
       "testedInCart": false
     },
     {
       "code": "SHJDMEL17",
       "terms": "R$100 OFF em compras acima de R$999. Categorias não informadas.\n\nCondições da publicação (código 3 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-16T13:59:54.000Z",
-      "freshUntil": "2026-12-16T19:59:54.000Z",
+      "observedAt": "2026-12-16T13:59:58.000Z",
+      "freshUntil": "2026-12-16T19:59:58.000Z",
       "testedInCart": false
     },
     {
       "code": "MELIMAISTECH",
       "terms": "10% OFF em compras acima de R$199, limitado a R$100. Exclusivo para clientes Meli+. Categorias não informadas.\n\nCondições da publicação (código 4 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-16T13:59:54.000Z",
-      "freshUntil": "2026-12-16T19:59:54.000Z",
+      "observedAt": "2026-12-16T13:59:58.000Z",
+      "freshUntil": "2026-12-16T19:59:58.000Z",
       "testedInCart": false
     },
     {
       "code": "JMELIL18",
       "terms": "R$20 OFF em compras acima de R$119. Categorias não informadas.\n\nCondições da publicação (código 1 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-16T13:59:54.000Z",
-      "freshUntil": "2026-12-16T19:59:54.000Z",
+      "observedAt": "2026-12-16T13:59:58.000Z",
+      "freshUntil": "2026-12-16T19:59:58.000Z",
       "testedInCart": false
     }
   ]
