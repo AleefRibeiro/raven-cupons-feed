@@ -3,9 +3,26 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-17",
-  "checkedAt": null,
-  "generatedAt": "2026-12-17T03:01:21.832Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-17T12:30:12.000Z",
+  "generatedAt": "2026-12-17T12:32:11.683Z",
+  "freshUntil": "2026-12-17T18:30:12.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "TECHMELIMAIS",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-17T12:30:12.000Z",
+      "freshUntil": "2026-12-17T18:30:12.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELI12",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-17T12:30:12.000Z",
+      "freshUntil": "2026-12-17T18:30:12.000Z",
+      "testedInCart": false
+    }
+  ]
 }
