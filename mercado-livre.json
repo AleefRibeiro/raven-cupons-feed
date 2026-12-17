@@ -3,11 +3,27 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-17",
-  "checkedAt": "2026-12-17T14:05:56.000Z",
-  "generatedAt": "2026-12-17T14:05:57.296Z",
-  "freshUntil": "2026-12-17T20:05:56.000Z",
+  "checkedAt": "2026-12-17T17:04:39.000Z",
+  "generatedAt": "2026-12-17T17:04:43.720Z",
+  "freshUntil": "2026-12-17T23:04:39.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "MELIAF",
+      "terms": "10% OFF. Mínimo, teto e categorias não informados.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-17T17:04:39.000Z",
+      "freshUntil": "2026-12-17T23:04:39.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIBY",
+      "terms": "20% OFF. Mínimo, teto e categorias não informados.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-17T17:04:39.000Z",
+      "freshUntil": "2026-12-17T23:04:39.000Z",
+      "testedInCart": false
+    },
     {
       "code": "TECHMELIMAIS",
       "terms": "10% OFF em Tecnologia nas compras acima de R$199, limitado a R$100. Exclusivo para clientes Meli+.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
