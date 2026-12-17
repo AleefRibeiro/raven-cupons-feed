@@ -3,25 +3,25 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-17",
-  "checkedAt": "2026-12-17T18:16:29.000Z",
-  "generatedAt": "2026-12-17T18:17:43.662Z",
-  "freshUntil": "2026-12-18T00:16:29.000Z",
+  "checkedAt": "2026-12-17T19:57:33.000Z",
+  "generatedAt": "2026-12-17T19:57:38.235Z",
+  "freshUntil": "2026-12-18T01:57:33.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "GSBMELI",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Lojas Oficiais. Desconto máximo de R$40; mínimo não informado.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-17T18:16:29.000Z",
-      "freshUntil": "2026-12-18T00:16:29.000Z",
+      "observedAt": "2026-12-17T19:57:33.000Z",
+      "freshUntil": "2026-12-18T01:57:33.000Z",
       "testedInCart": false
     },
     {
       "code": "BKMELI",
-      "terms": "25% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "25% OFF na Queima de Estoque. Desconto máximo de R$50; mínimo não informado.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-17T18:16:29.000Z",
-      "freshUntil": "2026-12-18T00:16:29.000Z",
+      "observedAt": "2026-12-17T19:57:33.000Z",
+      "freshUntil": "2026-12-18T01:57:33.000Z",
       "testedInCart": false
     },
     {
