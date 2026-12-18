@@ -4,24 +4,24 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-17",
   "checkedAt": "2026-12-17T19:57:40.000Z",
-  "generatedAt": "2026-12-17T19:57:48.548Z",
+  "generatedAt": "2026-12-18T00:16:52.812Z",
   "freshUntil": "2026-12-18T01:57:40.000Z",
   "status": "fresh",
   "coupons": [
     {
-      "code": "GSBMELI",
-      "terms": "10% OFF em Lojas Oficiais. Desconto máximo de R$40; mínimo não informado.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "code": "TECHMELIMAIS",
+      "terms": "10% OFF em Tecnologia nas compras acima de R$199, limitado a R$100. Exclusivo para clientes Meli+.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-17T19:57:40.000Z",
-      "freshUntil": "2026-12-18T01:57:40.000Z",
+      "observedAt": "2026-12-17T14:05:56.000Z",
+      "freshUntil": "2026-12-17T20:05:56.000Z",
       "testedInCart": false
     },
     {
-      "code": "BKMELI",
-      "terms": "25% OFF na Queima de Estoque. Desconto máximo de R$50; mínimo não informado.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "code": "MELI12",
+      "terms": "10% OFF em Livros e Jogos. Desconto máximo de R$30; mínimo não informado.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-17T19:57:40.000Z",
-      "freshUntil": "2026-12-18T01:57:40.000Z",
+      "observedAt": "2026-12-17T14:05:56.000Z",
+      "freshUntil": "2026-12-17T20:05:56.000Z",
       "testedInCart": false
     },
     {
@@ -41,19 +41,19 @@
       "testedInCart": false
     },
     {
-      "code": "TECHMELIMAIS",
-      "terms": "10% OFF em Tecnologia nas compras acima de R$199, limitado a R$100. Exclusivo para clientes Meli+.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "code": "GSBMELI",
+      "terms": "10% OFF em Lojas Oficiais. Desconto máximo de R$40; mínimo não informado.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-17T14:05:56.000Z",
-      "freshUntil": "2026-12-17T20:05:56.000Z",
+      "observedAt": "2026-12-17T19:57:40.000Z",
+      "freshUntil": "2026-12-18T01:57:40.000Z",
       "testedInCart": false
     },
     {
-      "code": "MELI12",
-      "terms": "10% OFF em Livros e Jogos. Desconto máximo de R$30; mínimo não informado.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "code": "BKMELI",
+      "terms": "25% OFF na Queima de Estoque. Desconto máximo de R$50; mínimo não informado.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-17T14:05:56.000Z",
-      "freshUntil": "2026-12-17T20:05:56.000Z",
+      "observedAt": "2026-12-17T19:57:40.000Z",
+      "freshUntil": "2026-12-18T01:57:40.000Z",
       "testedInCart": false
     }
   ]
