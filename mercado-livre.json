@@ -3,35 +3,33 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-18",
-  "checkedAt": "2026-12-18T12:29:17.000Z",
-  "generatedAt": "2026-12-18T12:30:15.961Z",
-  "freshUntil": "2026-12-18T18:29:17.000Z",
+  "checkedAt": "2026-12-18T13:58:29.000Z",
+  "generatedAt": "2026-12-18T13:58:29.989Z",
+  "freshUntil": "2026-12-18T19:58:29.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "VWMELI",
-      "terms": "R$ 40 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$40 OFF em compras a partir de R$399. Categorias não informadas.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-18T12:29:17.000Z",
-      "freshUntil": "2026-12-18T18:29:17.000Z",
-      "testedInCart": false,
-      "minTotalCents": 39900
+      "observedAt": "2026-12-18T13:58:29.000Z",
+      "freshUntil": "2026-12-18T19:58:29.000Z",
+      "testedInCart": false
     },
     {
       "code": "TNMEL1",
-      "terms": "R$ 100 OFF; compra mínima de R$ 999. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$100 OFF em compras a partir de R$999. Categorias não informadas.\n\nCondições da publicação (código 2 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-18T12:29:17.000Z",
-      "freshUntil": "2026-12-18T18:29:17.000Z",
-      "testedInCart": false,
-      "minTotalCents": 99900
+      "observedAt": "2026-12-18T13:58:29.000Z",
+      "freshUntil": "2026-12-18T19:58:29.000Z",
+      "testedInCart": false
     },
     {
       "code": "MELIMAISTEMTECH",
-      "terms": "R$ 100 OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$100 OFF em compras acima de R$199. Exclusivo para clientes Meli+. Categorias não informadas.\n\nCondições da publicação (código 3 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-18T12:29:17.000Z",
-      "freshUntil": "2026-12-18T18:29:17.000Z",
+      "observedAt": "2026-12-18T13:58:29.000Z",
+      "freshUntil": "2026-12-18T19:58:29.000Z",
       "testedInCart": false
     }
   ]
