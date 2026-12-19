@@ -3,9 +3,34 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-19",
-  "checkedAt": null,
-  "generatedAt": "2026-12-19T03:00:11.702Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-19T12:20:28.000Z",
+  "generatedAt": "2026-12-19T12:20:45.046Z",
+  "freshUntil": "2026-12-19T18:20:28.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "SJBFJGK",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-19T12:20:28.000Z",
+      "freshUntil": "2026-12-19T18:20:28.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "WHJEURB",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-19T12:20:28.000Z",
+      "freshUntil": "2026-12-19T18:20:28.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "DHIEBAK",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-19T12:20:28.000Z",
+      "freshUntil": "2026-12-19T18:20:28.000Z",
+      "testedInCart": false
+    }
+  ]
 }
