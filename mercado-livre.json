@@ -3,18 +3,46 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-19",
-  "checkedAt": "2026-12-19T17:03:28.000Z",
-  "generatedAt": "2026-12-19T17:03:40.557Z",
-  "freshUntil": "2026-12-19T23:03:28.000Z",
+  "checkedAt": "2026-12-19T18:16:01.000Z",
+  "generatedAt": "2026-12-19T18:17:29.508Z",
+  "freshUntil": "2026-12-20T00:16:01.000Z",
   "status": "fresh",
   "coupons": [
     {
-      "code": "MELIGARANTEHOJE",
-      "terms": "10% OFF em compras a partir de R$199, limitado a R$100. Categorias não informadas.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "code": "JSDNFIR",
+      "terms": "R$ 100 OFF; compra mínima de R$ 999. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
       "expiresAt": null,
-      "observedAt": "2026-12-19T17:03:28.000Z",
-      "freshUntil": "2026-12-19T23:03:28.000Z",
-      "testedInCart": false
+      "observedAt": "2026-12-19T18:16:01.000Z",
+      "freshUntil": "2026-12-20T00:16:01.000Z",
+      "testedInCart": false,
+      "minTotalCents": 99900
+    },
+    {
+      "code": "MELI63N",
+      "terms": "R$ 20 OFF; compra mínima de R$ 119. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-19T18:16:01.000Z",
+      "freshUntil": "2026-12-20T00:16:01.000Z",
+      "testedInCart": false,
+      "minTotalCents": 11900
+    },
+    {
+      "code": "MEL1POK",
+      "terms": "R$ 40 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-19T18:16:01.000Z",
+      "freshUntil": "2026-12-20T00:16:01.000Z",
+      "testedInCart": false,
+      "minTotalCents": 39900
+    },
+    {
+      "code": "MELIGARANTEHOJE",
+      "terms": "10% OFF; compra mínima de R$ 199. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-19T18:16:01.000Z",
+      "freshUntil": "2026-12-20T00:16:01.000Z",
+      "testedInCart": false,
+      "minTotalCents": 19900
     },
     {
       "code": "SJBFJGK",
