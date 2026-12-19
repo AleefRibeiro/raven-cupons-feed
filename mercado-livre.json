@@ -3,33 +3,33 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-19",
-  "checkedAt": "2026-12-19T12:20:28.000Z",
-  "generatedAt": "2026-12-19T12:20:45.046Z",
-  "freshUntil": "2026-12-19T18:20:28.000Z",
+  "checkedAt": "2026-12-19T13:59:36.000Z",
+  "generatedAt": "2026-12-19T13:59:44.117Z",
+  "freshUntil": "2026-12-19T19:59:36.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "SJBFJGK",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em Entregas Full, limitado a R$20. Compra mínima não informada.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-19T12:20:28.000Z",
-      "freshUntil": "2026-12-19T18:20:28.000Z",
+      "observedAt": "2026-12-19T13:59:36.000Z",
+      "freshUntil": "2026-12-19T19:59:36.000Z",
       "testedInCart": false
     },
     {
       "code": "WHJEURB",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em Decoração e Eletros, limitado a R$60. Compra mínima não informada.\n\nCondições da publicação (código 2 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-19T12:20:28.000Z",
-      "freshUntil": "2026-12-19T18:20:28.000Z",
+      "observedAt": "2026-12-19T13:59:36.000Z",
+      "freshUntil": "2026-12-19T19:59:36.000Z",
       "testedInCart": false
     },
     {
       "code": "DHIEBAK",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Lojas Oficiais, limitado a R$40. Compra mínima não informada.\n\nCondições da publicação (código 3 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-19T12:20:28.000Z",
-      "freshUntil": "2026-12-19T18:20:28.000Z",
+      "observedAt": "2026-12-19T13:59:36.000Z",
+      "freshUntil": "2026-12-19T19:59:36.000Z",
       "testedInCart": false
     }
   ]
