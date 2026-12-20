@@ -3,17 +3,17 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-20",
-  "checkedAt": "2026-12-20T18:07:11.000Z",
-  "generatedAt": "2026-12-20T18:07:24.320Z",
-  "freshUntil": "2026-12-21T00:07:11.000Z",
+  "checkedAt": "2026-12-20T19:56:15.000Z",
+  "generatedAt": "2026-12-20T19:56:22.258Z",
+  "freshUntil": "2026-12-21T01:56:15.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "AJMELI",
-      "terms": "R$ 200 OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$200 OFF em compras acima de R$1.599. Categorias não informadas.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-20T18:07:11.000Z",
-      "freshUntil": "2026-12-21T00:07:11.000Z",
+      "observedAt": "2026-12-20T19:56:15.000Z",
+      "freshUntil": "2026-12-21T01:56:15.000Z",
       "testedInCart": false
     },
     {
