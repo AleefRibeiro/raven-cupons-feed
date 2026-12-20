@@ -3,9 +3,26 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-20",
-  "checkedAt": null,
-  "generatedAt": "2026-12-20T03:00:42.721Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-20T17:01:22.000Z",
+  "generatedAt": "2026-12-20T17:01:28.487Z",
+  "freshUntil": "2026-12-20T23:01:22.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "MAISOFERTAS15",
+      "terms": "15% OFF em produtos elegíveis. Compra mínima R$1; desconto máximo R$500. Vigência informada até 09/01, enquanto durarem os estoques.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Ano da vigência, categorias/vendedores, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-20T17:01:22.000Z",
+      "freshUntil": "2026-12-20T23:01:22.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "LEVEAGORA18",
+      "terms": "18% OFF em produtos elegíveis. Compra mínima R$1; desconto máximo R$500. Vigência informada até 31/01, enquanto durarem os estoques.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Ano da vigência, categorias/vendedores, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-20T17:01:22.000Z",
+      "freshUntil": "2026-12-20T23:01:22.000Z",
+      "testedInCart": false
+    }
+  ]
 }
