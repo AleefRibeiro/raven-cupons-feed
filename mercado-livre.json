@@ -3,25 +3,25 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-21",
-  "checkedAt": "2026-12-21T12:12:43.000Z",
-  "generatedAt": "2026-12-21T12:12:44.436Z",
-  "freshUntil": "2026-12-21T18:12:43.000Z",
+  "checkedAt": "2026-12-21T13:58:40.000Z",
+  "generatedAt": "2026-12-21T13:58:48.751Z",
+  "freshUntil": "2026-12-21T19:58:40.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "MELI3E",
-      "terms": "R$ 40 OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$40 OFF em compras acima de R$399. Divulgado para todo o site, sujeito à elegibilidade.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-21T12:12:43.000Z",
-      "freshUntil": "2026-12-21T18:12:43.000Z",
+      "observedAt": "2026-12-21T13:58:40.000Z",
+      "freshUntil": "2026-12-21T19:58:40.000Z",
       "testedInCart": false
     },
     {
       "code": "JCMELI",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em Auto e Ferramentas, limitado a R$40. Compra mínima não informada.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-21T12:12:43.000Z",
-      "freshUntil": "2026-12-21T18:12:43.000Z",
+      "observedAt": "2026-12-21T13:58:40.000Z",
+      "freshUntil": "2026-12-21T19:58:40.000Z",
       "testedInCart": false
     }
   ]
