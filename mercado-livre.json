@@ -3,8 +3,8 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-21",
-  "checkedAt": "2026-12-21T22:56:10.000Z",
-  "generatedAt": "2026-12-21T22:56:12.921Z",
+  "checkedAt": "2026-12-21T22:56:13.000Z",
+  "generatedAt": "2026-12-21T22:56:23.194Z",
   "freshUntil": "2026-12-22T02:59:59.999Z",
   "status": "fresh",
   "coupons": [
@@ -68,7 +68,7 @@
       "code": "MELITD",
       "terms": "15% OFF. Compra mínima, teto de desconto e categorias não informados.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-21T22:56:10.000Z",
+      "observedAt": "2026-12-21T22:56:13.000Z",
       "freshUntil": "2026-12-22T02:59:59.999Z",
       "testedInCart": false
     },
@@ -76,7 +76,7 @@
       "code": "ICMELI",
       "terms": "10% OFF. Compra mínima, teto de desconto e categorias não informados.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-21T22:56:10.000Z",
+      "observedAt": "2026-12-21T22:56:13.000Z",
       "freshUntil": "2026-12-22T02:59:59.999Z",
       "testedInCart": false
     }
