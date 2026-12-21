@@ -3,9 +3,26 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-21",
-  "checkedAt": null,
-  "generatedAt": "2026-12-21T03:00:41.913Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-21T12:12:43.000Z",
+  "generatedAt": "2026-12-21T12:12:44.436Z",
+  "freshUntil": "2026-12-21T18:12:43.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "MELI3E",
+      "terms": "R$ 40 OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-21T12:12:43.000Z",
+      "freshUntil": "2026-12-21T18:12:43.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "JCMELI",
+      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-21T12:12:43.000Z",
+      "freshUntil": "2026-12-21T18:12:43.000Z",
+      "testedInCart": false
+    }
+  ]
 }
