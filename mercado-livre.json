@@ -3,49 +3,49 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-21",
-  "checkedAt": "2026-12-21T15:07:16.000Z",
-  "generatedAt": "2026-12-21T15:07:48.619Z",
-  "freshUntil": "2026-12-21T21:07:16.000Z",
+  "checkedAt": "2026-12-21T17:00:46.000Z",
+  "generatedAt": "2026-12-21T17:00:51.455Z",
+  "freshUntil": "2026-12-21T23:00:46.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "1WMELI",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em Perfumes, limitado a R$40. Compra mínima não informada.\n\nCondições da publicação (código 1 de 5): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-21T15:07:16.000Z",
-      "freshUntil": "2026-12-21T21:07:16.000Z",
+      "observedAt": "2026-12-21T17:00:46.000Z",
+      "freshUntil": "2026-12-21T23:00:46.000Z",
       "testedInCart": false
     },
     {
       "code": "MELIHC",
-      "terms": "15% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "15% OFF em Decoração e Eletros, limitado a R$60. Compra mínima não informada.\n\nCondições da publicação (código 2 de 5): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-21T15:07:16.000Z",
-      "freshUntil": "2026-12-21T21:07:16.000Z",
+      "observedAt": "2026-12-21T17:00:46.000Z",
+      "freshUntil": "2026-12-21T23:00:46.000Z",
       "testedInCart": false
     },
     {
       "code": "NATALDIVERTIDO",
-      "terms": "35% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "35% OFF em Brinquedos, limitado a R$56. Compra mínima não informada.\n\nCondições da publicação (código 3 de 5): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-21T15:07:16.000Z",
-      "freshUntil": "2026-12-21T21:07:16.000Z",
+      "observedAt": "2026-12-21T17:00:46.000Z",
+      "freshUntil": "2026-12-21T23:00:46.000Z",
       "testedInCart": false
     },
     {
       "code": "HSMELI",
-      "terms": "25% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "25% OFF na Queima de Estoque, limitado a R$50. Compra mínima não informada.\n\nCondições da publicação (código 4 de 5): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-21T15:07:16.000Z",
-      "freshUntil": "2026-12-21T21:07:16.000Z",
+      "observedAt": "2026-12-21T17:00:46.000Z",
+      "freshUntil": "2026-12-21T23:00:46.000Z",
       "testedInCart": false
     },
     {
       "code": "ESPORTE1212",
-      "terms": "8% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "8% OFF em Esportes. Compra mínima e teto de desconto não informados.\n\nCondições da publicação (código 5 de 5): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-21T15:07:16.000Z",
-      "freshUntil": "2026-12-21T21:07:16.000Z",
+      "observedAt": "2026-12-21T17:00:46.000Z",
+      "freshUntil": "2026-12-21T23:00:46.000Z",
       "testedInCart": false
     },
     {
