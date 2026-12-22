@@ -3,19 +3,34 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-22",
-  "checkedAt": "2026-12-22T12:06:34.000Z",
-  "generatedAt": "2026-12-22T12:08:12.180Z",
-  "freshUntil": "2026-12-22T18:06:34.000Z",
+  "checkedAt": "2026-12-22T14:03:34.000Z",
+  "generatedAt": "2026-12-22T14:03:37.963Z",
+  "freshUntil": "2026-12-22T20:03:34.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "MELI5L",
-      "terms": "R$ 40 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$40 OFF em compras a partir de R$399. Categorias não informadas.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-22T12:06:34.000Z",
-      "freshUntil": "2026-12-22T18:06:34.000Z",
-      "testedInCart": false,
-      "minTotalCents": 39900
+      "observedAt": "2026-12-22T14:03:34.000Z",
+      "freshUntil": "2026-12-22T20:03:34.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "ICMELI",
+      "terms": "10% OFF. Compra mínima, teto de desconto e categorias não informados.\n\nCondições da publicação (código 2 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-22T14:03:34.000Z",
+      "freshUntil": "2026-12-22T20:03:34.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELITD",
+      "terms": "15% OFF. Compra mínima, teto de desconto e categorias não informados.\n\nCondições da publicação (código 3 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-22T14:03:34.000Z",
+      "freshUntil": "2026-12-22T20:03:34.000Z",
+      "testedInCart": false
     }
   ]
 }
