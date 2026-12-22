@@ -3,9 +3,19 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-22",
-  "checkedAt": null,
-  "generatedAt": "2026-12-22T03:01:16.503Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-22T12:06:34.000Z",
+  "generatedAt": "2026-12-22T12:08:12.180Z",
+  "freshUntil": "2026-12-22T18:06:34.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "MELI5L",
+      "terms": "R$ 40 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-22T12:06:34.000Z",
+      "freshUntil": "2026-12-22T18:06:34.000Z",
+      "testedInCart": false,
+      "minTotalCents": 39900
+    }
+  ]
 }
