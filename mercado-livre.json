@@ -2,83 +2,10 @@
   "schemaVersion": 1,
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
-  "sourceDate": "2026-12-21",
-  "checkedAt": "2026-12-21T22:56:13.000Z",
-  "generatedAt": "2026-12-21T22:56:23.194Z",
-  "freshUntil": "2026-12-22T02:59:59.999Z",
-  "status": "fresh",
-  "coupons": [
-    {
-      "code": "MELI3E",
-      "terms": "R$40 OFF em compras acima de R$399. Divulgado para todo o site, sujeito à elegibilidade.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-21T13:58:40.000Z",
-      "freshUntil": "2026-12-21T19:58:40.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "JCMELI",
-      "terms": "15% OFF em Auto e Ferramentas, limitado a R$40. Compra mínima não informada.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-21T13:58:40.000Z",
-      "freshUntil": "2026-12-21T19:58:40.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "1WMELI",
-      "terms": "15% OFF em Perfumes, limitado a R$40. Compra mínima não informada.\n\nCondições da publicação (código 1 de 5): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-21T17:00:46.000Z",
-      "freshUntil": "2026-12-21T23:00:46.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "MELIHC",
-      "terms": "15% OFF em Decoração e Eletros, limitado a R$60. Compra mínima não informada.\n\nCondições da publicação (código 2 de 5): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-21T17:00:46.000Z",
-      "freshUntil": "2026-12-21T23:00:46.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "NATALDIVERTIDO",
-      "terms": "35% OFF em Brinquedos, limitado a R$56. Compra mínima não informada.\n\nCondições da publicação (código 3 de 5): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-21T17:00:46.000Z",
-      "freshUntil": "2026-12-21T23:00:46.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "HSMELI",
-      "terms": "25% OFF na Queima de Estoque, limitado a R$50. Compra mínima não informada.\n\nCondições da publicação (código 4 de 5): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-21T17:00:46.000Z",
-      "freshUntil": "2026-12-21T23:00:46.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "ESPORTE1212",
-      "terms": "8% OFF em Esportes. Compra mínima e teto de desconto não informados.\n\nCondições da publicação (código 5 de 5): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-21T17:00:46.000Z",
-      "freshUntil": "2026-12-21T23:00:46.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "MELITD",
-      "terms": "15% OFF. Compra mínima, teto de desconto e categorias não informados.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-21T22:56:13.000Z",
-      "freshUntil": "2026-12-22T02:59:59.999Z",
-      "testedInCart": false
-    },
-    {
-      "code": "ICMELI",
-      "terms": "10% OFF. Compra mínima, teto de desconto e categorias não informados.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis, sujeitos à disponibilidade e aceitação no carrinho. Vigência, pagamento, frete e limite de usos não informados; demais restrições não informadas.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-21T22:56:13.000Z",
-      "freshUntil": "2026-12-22T02:59:59.999Z",
-      "testedInCart": false
-    }
-  ]
+  "sourceDate": "2026-12-22",
+  "checkedAt": null,
+  "generatedAt": "2026-12-22T03:01:16.503Z",
+  "freshUntil": null,
+  "status": "missing",
+  "coupons": []
 }
