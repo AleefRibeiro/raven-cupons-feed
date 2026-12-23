@@ -3,9 +3,19 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-23",
-  "checkedAt": null,
-  "generatedAt": "2026-12-23T03:00:00.480Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-23T15:03:50.000Z",
+  "generatedAt": "2026-12-23T15:05:16.200Z",
+  "freshUntil": "2026-12-23T21:03:50.000Z",
+  "status": "fresh",
+  "coupons": [
+    {
+      "code": "OXMELI",
+      "terms": "R$ 40 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-23T15:03:50.000Z",
+      "freshUntil": "2026-12-23T21:03:50.000Z",
+      "testedInCart": false,
+      "minTotalCents": 39900
+    }
+  ]
 }
