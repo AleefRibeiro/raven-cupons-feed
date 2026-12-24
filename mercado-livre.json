@@ -3,10 +3,10 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-24",
-  "checkedAt": "2026-12-24T16:58:23.000Z",
-  "generatedAt": "2026-12-24T23:00:04.286Z",
-  "freshUntil": "2026-12-24T22:58:23.000Z",
-  "status": "stale",
+  "checkedAt": "2026-12-24T23:05:29.000Z",
+  "generatedAt": "2026-12-24T23:05:33.374Z",
+  "freshUntil": "2026-12-25T02:59:59.999Z",
+  "status": "fresh",
   "coupons": [
     {
       "code": "MELI8W",
@@ -30,6 +30,14 @@
       "expiresAt": null,
       "observedAt": "2026-12-24T16:58:23.000Z",
       "freshUntil": "2026-12-24T22:58:23.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIWE",
+      "terms": "10% OFF. Mínimo e teto não informados.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Categorias, vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-24T23:05:29.000Z",
+      "freshUntil": "2026-12-25T02:59:59.999Z",
       "testedInCart": false
     }
   ]
