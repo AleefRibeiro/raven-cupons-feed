@@ -4,10 +4,18 @@
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-24",
   "checkedAt": "2026-12-24T16:58:23.000Z",
-  "generatedAt": "2026-12-24T16:58:26.351Z",
+  "generatedAt": "2026-12-24T21:06:42.615Z",
   "freshUntil": "2026-12-24T22:58:23.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "MELI8W",
+      "terms": "R$40 OFF em compras acima de R$399.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Categorias, vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-24T14:03:49.000Z",
+      "freshUntil": "2026-12-24T20:03:49.000Z",
+      "testedInCart": false
+    },
     {
       "code": "MELI8J",
       "terms": "15% OFF em Moda e Bem-estar, em compras acima de R$159. Desconto máximo de R$40.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas selecionados; confira a aceitação no carrinho. Vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
@@ -22,14 +30,6 @@
       "expiresAt": null,
       "observedAt": "2026-12-24T16:58:23.000Z",
       "freshUntil": "2026-12-24T22:58:23.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "MELI8W",
-      "terms": "R$40 OFF em compras acima de R$399.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Categorias, vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-24T14:03:49.000Z",
-      "freshUntil": "2026-12-24T20:03:49.000Z",
       "testedInCart": false
     }
   ]
