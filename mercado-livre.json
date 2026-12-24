@@ -3,10 +3,10 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-23",
-  "checkedAt": "2026-12-23T17:04:22.000Z",
-  "generatedAt": "2026-12-23T23:05:58.899Z",
-  "freshUntil": "2026-12-23T23:04:22.000Z",
-  "status": "stale",
+  "checkedAt": "2026-12-24T02:04:27.000Z",
+  "generatedAt": "2026-12-24T02:04:28.395Z",
+  "freshUntil": "2026-12-24T02:59:59.999Z",
+  "status": "fresh",
   "coupons": [
     {
       "code": "OXMELI",
@@ -14,6 +14,22 @@
       "expiresAt": null,
       "observedAt": "2026-12-23T17:04:22.000Z",
       "freshUntil": "2026-12-23T23:04:22.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "MELIJS",
+      "terms": "15% OFF. Mínimo e teto não informados.\n\nCondições da publicação (código 1 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Categorias, vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-24T02:04:27.000Z",
+      "freshUntil": "2026-12-24T02:59:59.999Z",
+      "testedInCart": false
+    },
+    {
+      "code": "IDMELI356",
+      "terms": "10% OFF. Mínimo e teto não informados.\n\nCondições da publicação (código 2 de 2): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Categorias, vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-24T02:04:27.000Z",
+      "freshUntil": "2026-12-24T02:59:59.999Z",
       "testedInCart": false
     }
   ]
