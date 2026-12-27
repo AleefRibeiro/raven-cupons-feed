@@ -3,35 +3,34 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-27",
-  "checkedAt": "2026-12-27T12:05:41.000Z",
-  "generatedAt": "2026-12-27T12:07:14.593Z",
-  "freshUntil": "2026-12-27T18:05:41.000Z",
+  "checkedAt": "2026-12-27T14:05:32.000Z",
+  "generatedAt": "2026-12-27T14:05:34.096Z",
+  "freshUntil": "2026-12-27T20:05:32.000Z",
   "status": "fresh",
   "coupons": [
     {
       "code": "MELIL9",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Decoração e Eletros. Desconto máximo de R$60; mínimo não informado.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-27T12:05:41.000Z",
-      "freshUntil": "2026-12-27T18:05:41.000Z",
+      "observedAt": "2026-12-27T14:05:32.000Z",
+      "freshUntil": "2026-12-27T20:05:32.000Z",
       "testedInCart": false
     },
     {
       "code": "BOASFESTAS",
-      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "10% OFF em Perfumes. Desconto máximo de R$300; mínimo não informado.\n\nCondições da publicação (código 2 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-27T12:05:41.000Z",
-      "freshUntil": "2026-12-27T18:05:41.000Z",
+      "observedAt": "2026-12-27T14:05:32.000Z",
+      "freshUntil": "2026-12-27T20:05:32.000Z",
       "testedInCart": false
     },
     {
       "code": "DESCONTOAUTO",
-      "terms": "R$ 35 OFF; compra mínima de R$ 299. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "terms": "R$35 OFF em Peças de Automóveis, em compras a partir de R$299.\n\nCondições da publicação (código 3 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
       "expiresAt": null,
-      "observedAt": "2026-12-27T12:05:41.000Z",
-      "freshUntil": "2026-12-27T18:05:41.000Z",
-      "testedInCart": false,
-      "minTotalCents": 29900
+      "observedAt": "2026-12-27T14:05:32.000Z",
+      "freshUntil": "2026-12-27T20:05:32.000Z",
+      "testedInCart": false
     }
   ]
 }
