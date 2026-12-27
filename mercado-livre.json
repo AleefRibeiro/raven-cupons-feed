@@ -3,11 +3,46 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-27",
-  "checkedAt": "2026-12-27T16:58:32.000Z",
-  "generatedAt": "2026-12-27T21:18:16.621Z",
-  "freshUntil": "2026-12-27T22:58:32.000Z",
+  "checkedAt": "2026-12-27T22:10:44.000Z",
+  "generatedAt": "2026-12-27T22:11:39.510Z",
+  "freshUntil": "2026-12-28T02:59:59.999Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "MELIN27",
+      "terms": "R$ 120 OFF; compra mínima de R$ 999. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-27T22:10:44.000Z",
+      "freshUntil": "2026-12-28T02:59:59.999Z",
+      "testedInCart": false,
+      "minTotalCents": 99900
+    },
+    {
+      "code": "VADSJYE",
+      "terms": "R$ 45 OFF; compra mínima de R$ 399. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-27T22:10:44.000Z",
+      "freshUntil": "2026-12-28T02:59:59.999Z",
+      "testedInCart": false,
+      "minTotalCents": 39900
+    },
+    {
+      "code": "MILIKBS",
+      "terms": "R$ 15 OFF; compra mínima de R$ 119. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-27T22:10:44.000Z",
+      "freshUntil": "2026-12-28T02:59:59.999Z",
+      "testedInCart": false,
+      "minTotalCents": 11900
+    },
+    {
+      "code": "MELIOI",
+      "terms": "10% OFF em compras acima de R$159. Desconto máximo de R$60; categorias não informadas.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-27T16:58:32.000Z",
+      "freshUntil": "2026-12-27T22:58:32.000Z",
+      "testedInCart": false
+    },
     {
       "code": "MELIL9",
       "terms": "10% OFF em Decoração e Eletros. Desconto máximo de R$60; mínimo não informado.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
@@ -30,14 +65,6 @@
       "expiresAt": null,
       "observedAt": "2026-12-27T14:05:32.000Z",
       "freshUntil": "2026-12-27T20:05:32.000Z",
-      "testedInCart": false
-    },
-    {
-      "code": "MELIOI",
-      "terms": "10% OFF em compras acima de R$159. Desconto máximo de R$60; categorias não informadas.\n\nCondições da publicação (código 1 de 1): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-27T16:58:32.000Z",
-      "freshUntil": "2026-12-27T22:58:32.000Z",
       "testedInCart": false
     }
   ]
