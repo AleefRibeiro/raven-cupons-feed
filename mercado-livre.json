@@ -3,11 +3,19 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-27",
-  "checkedAt": "2026-12-27T14:05:32.000Z",
-  "generatedAt": "2026-12-27T14:05:34.096Z",
-  "freshUntil": "2026-12-27T20:05:32.000Z",
+  "checkedAt": "2026-12-27T15:16:34.000Z",
+  "generatedAt": "2026-12-27T15:17:54.222Z",
+  "freshUntil": "2026-12-27T21:16:34.000Z",
   "status": "fresh",
   "coupons": [
+    {
+      "code": "MELIOI",
+      "terms": "10% OFF. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-27T15:16:34.000Z",
+      "freshUntil": "2026-12-27T21:16:34.000Z",
+      "testedInCart": false
+    },
     {
       "code": "MELIL9",
       "terms": "10% OFF em Decoração e Eletros. Desconto máximo de R$60; mínimo não informado.\n\nCondições da publicação (código 1 de 3): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira a aceitação no carrinho. Vendedores, vigência, frete, pagamento, limite de usos e demais restrições não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
