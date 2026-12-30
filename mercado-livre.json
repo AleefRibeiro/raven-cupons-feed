@@ -2,43 +2,10 @@
   "schemaVersion": 1,
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
-  "sourceDate": "2026-12-29",
-  "checkedAt": "2026-12-30T01:56:32.000Z",
-  "generatedAt": "2026-12-30T01:56:36.121Z",
-  "freshUntil": "2026-12-30T02:59:59.999Z",
-  "status": "fresh",
-  "coupons": [
-    {
-      "code": "MELIGARNIER",
-      "terms": "15% OFF; mínimo e teto não informados\n\nCondições da publicação (código 1 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira restrições e aceitação no carrinho. Categorias/vendedores, região, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-30T01:56:32.000Z",
-      "freshUntil": "2026-12-30T02:59:59.999Z",
-      "testedInCart": false
-    },
-    {
-      "code": "MELILOREAL",
-      "terms": "15% OFF; mínimo e teto não informados\n\nCondições da publicação (código 2 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira restrições e aceitação no carrinho. Categorias/vendedores, região, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-30T01:56:32.000Z",
-      "freshUntil": "2026-12-30T02:59:59.999Z",
-      "testedInCart": false
-    },
-    {
-      "code": "MELIMAYBELLINE",
-      "terms": "15% OFF; mínimo e teto não informados\n\nCondições da publicação (código 3 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira restrições e aceitação no carrinho. Categorias/vendedores, região, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-30T01:56:32.000Z",
-      "freshUntil": "2026-12-30T02:59:59.999Z",
-      "testedInCart": false
-    },
-    {
-      "code": "MELIELSEVE",
-      "terms": "15% OFF; mínimo e teto não informados\n\nCondições da publicação (código 4 de 4): Divulgados no Gearhead Ofertas\n\nPara itens e contas elegíveis; confira restrições e aceitação no carrinho. Categorias/vendedores, região, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
-      "expiresAt": null,
-      "observedAt": "2026-12-30T01:56:32.000Z",
-      "freshUntil": "2026-12-30T02:59:59.999Z",
-      "testedInCart": false
-    }
-  ]
+  "sourceDate": "2026-12-30",
+  "checkedAt": null,
+  "generatedAt": "2026-12-30T03:00:27.466Z",
+  "freshUntil": null,
+  "status": "missing",
+  "coupons": []
 }
