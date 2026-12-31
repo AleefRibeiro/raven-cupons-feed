@@ -3,9 +3,80 @@
   "store": "mercado-livre",
   "source": "Gearhead Ofertas",
   "sourceDate": "2026-12-31",
-  "checkedAt": null,
-  "generatedAt": "2026-12-31T03:01:32.373Z",
-  "freshUntil": null,
-  "status": "missing",
-  "coupons": []
+  "checkedAt": "2026-12-30T17:05:48.317Z",
+  "generatedAt": "2026-12-31T15:12:22.615Z",
+  "freshUntil": "2026-12-30T23:05:48.317Z",
+  "status": "stale",
+  "coupons": [
+    {
+      "code": "OFERTACOMDESCONTO30",
+      "terms": "30% OFF; compras a partir de R$1; teto R$500. Ofertas de vendedores e itens elegíveis. Vigência não informada.\n\nCondições da publicação (código 1 de 6): Divulgados no Gearhead Ofertas\n\nOfertas de vendedores, itens e contas elegíveis; confira restrições e aceitação no carrinho. Categorias/vendedores específicos, região, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-30T17:05:48.317Z",
+      "freshUntil": "2026-12-30T23:05:48.317Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "SELECAONOML30",
+      "terms": "30% OFF; compras a partir de R$1; teto R$500. Ofertas de vendedores e itens elegíveis. Vigência não informada.\n\nCondições da publicação (código 2 de 6): Divulgados no Gearhead Ofertas\n\nOfertas de vendedores, itens e contas elegíveis; confira restrições e aceitação no carrinho. Categorias/vendedores específicos, região, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-30T17:05:48.317Z",
+      "freshUntil": "2026-12-30T23:05:48.317Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "OFERTANAMAO30",
+      "terms": "30% OFF; compras a partir de R$1; teto R$500. Ofertas de vendedores e itens elegíveis. Vigência não informada.\n\nCondições da publicação (código 3 de 6): Divulgados no Gearhead Ofertas\n\nOfertas de vendedores, itens e contas elegíveis; confira restrições e aceitação no carrinho. Categorias/vendedores específicos, região, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-30T17:05:48.317Z",
+      "freshUntil": "2026-12-30T23:05:48.317Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "DESCONTOEXTRA",
+      "terms": "25% OFF; compras a partir de R$1; teto R$500. Ofertas de vendedores e itens elegíveis. Vigência não informada.\n\nCondições da publicação (código 4 de 6): Divulgados no Gearhead Ofertas\n\nOfertas de vendedores, itens e contas elegíveis; confira restrições e aceitação no carrinho. Categorias/vendedores específicos, região, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-30T17:05:48.317Z",
+      "freshUntil": "2026-12-30T23:05:48.317Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "POUPAAGORA35",
+      "terms": "35% OFF; compras a partir de R$1; teto R$500. Ofertas de vendedores e itens elegíveis. Vigência não informada.\n\nCondições da publicação (código 5 de 6): Divulgados no Gearhead Ofertas\n\nOfertas de vendedores, itens e contas elegíveis; confira restrições e aceitação no carrinho. Categorias/vendedores específicos, região, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-30T17:05:48.317Z",
+      "freshUntil": "2026-12-30T23:05:48.317Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "SEUFAVORITO30",
+      "terms": "30% OFF; compras a partir de R$1; teto R$500. Ofertas de vendedores e itens elegíveis. Vigência não informada.\n\nCondições da publicação (código 6 de 6): Divulgados no Gearhead Ofertas\n\nOfertas de vendedores, itens e contas elegíveis; confira restrições e aceitação no carrinho. Categorias/vendedores específicos, região, pagamento, frete, limite de usos e vigência não informados.\n\nObservado na publicação do Gearhead Ofertas. Validade e aceitação não verificadas no carrinho.",
+      "expiresAt": null,
+      "observedAt": "2026-12-30T17:05:48.317Z",
+      "freshUntil": "2026-12-30T23:05:48.317Z",
+      "testedInCart": false,
+      "minTotalCents": 100
+    },
+    {
+      "code": "MODA",
+      "terms": "Valor do desconto não informado. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-30T15:00:46.000Z",
+      "freshUntil": "2026-12-30T21:00:46.000Z",
+      "testedInCart": false
+    },
+    {
+      "code": "APROVEITAMAIS",
+      "terms": "Valor do desconto não informado. Cupom divulgado, não testado no carrinho. Outras condições podem se aplicar.",
+      "expiresAt": null,
+      "observedAt": "2026-12-30T12:13:08.000Z",
+      "freshUntil": "2026-12-30T18:13:08.000Z",
+      "testedInCart": false
+    }
+  ]
 }
